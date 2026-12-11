@@ -1,0 +1,29 @@
+# Recommended Linux x86_64 / Python 3.10 baseline; one environment.
+# Install torch FIRST from its CUDA index, then install this file.
+# python -m pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cu128
+# python -m pip install --only-binary=:all: torch_scatter==2.1.2 -f https://data.pyg.org/whl/torch-2.8.0+cu128.html
+--find-links https://data.pyg.org/whl/torch-2.8.0+cu128.html
+torch==2.8.0
+torch_geometric==2.7.0
+torch_scatter==2.1.2
+transformers==4.57.6
+bitsandbytes==0.48.2
+accelerate==1.11.0
+scipy==1.13.1
+numpy==1.26.4
+safetensors==0.6.2
+pyyaml==6.0.2
+tqdm==4.67.1
+pytest==8.4.2
+sentencepiece==0.2.1
+protobuf>=4.25,<6
+requests>=2.32,<3
+jinja2>=3.1.6,<4
+easydict==1.13
+pcst_fast==1.0.10
+networkx>=3.2,<4
+matplotlib>=3.8,<4
+pandas>=2.2,<3
+peft>=0.17,<0.19
+# Optional UI monitors use tkinter (Linux distro python3-tk); Windows-only winreg is not portable.
+# Do not run official main.py/pretrain.py on import (they have training side effects).

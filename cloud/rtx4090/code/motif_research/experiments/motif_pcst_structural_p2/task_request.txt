@@ -1,0 +1,150 @@
+# 任务指令：MOTIF 结构证据检索重构——反事实保真度评测（阶段一）与 Grounded-PCST vs. 对比式 Direct-Path 决胜实验（阶段二）
+
+## 0. 背景与核心目标
+当前 P1 纯结构检索实验（基线提交 `180f77feccfea1f7dfc26a86cb2162073444df55`，冻结主干 `MOTIF + B2 + D*`）已暴露两个关键问题：
+1. 在 `FBIngram_25`、`WN18RRInductive_v1`、`FB15k237Inductive_v1`、`NELLInductive_v1` 四张开发图上，R2/R3/R4 的独立证据排序 MRR 完全一致，源域验证融合权重 $\lambda=0$；
+2. 当前采用“全局关系级 B2 边奖励 + Top-12 全候选骨干保底 + 无向 PCST 求解 + 浅层手工单路径评分器”，存在外围废边、预算被保底路径架空、以及手工评分器失真等结构性错配。
+
+**本轮严格目标（在 RTX 3060 Laptop 6GB / WSL Ubuntu 24.04 下完成，LLM API 调用数 = 0）：**
+- **停止**一切打磨浅层手工评分器或搜索非零 $\lambda$ 的无效尝试；
+- **阶段一**：查明 R2–R4 同分根因，建立基于**冻结 MOTIF (B2+D\*) 主干**的无偏反事实充分性（Fidelity-）与必要性（Fidelity+）评测管道；
+- **阶段二**：将全局关系奖励重构为**实体级 1/2/3 跳闭合模体接地 + 候选对比判别评分**，取消强制 Top-12 全覆盖保底，在严格相同的 **32 边有向事实预算**下让 `Grounded-PCST` 与去 PCST 化的 `Direct-Path` 正面决战，给出 **“保留还是彻底砍掉 PCST”** 的定量决策结论。
+
+---
+
+## 1. 工程与实验铁律（违反任意一条均视为失败）
+1. **目录与分支隔离**：新建独立分支（如 `experiment/p2-fidelity-direct-path`）及独立工作目录 `experiments/motif_pcst_structural_p2/`，**禁止直接覆写 P1 已有结果文件与历史日志**；可复用 P1 的公共图加载、B2+D\* 主干推理与局部图构建代码。
+2. **严格零泄漏**：
+   - 构建候选池、竞争池 $C_{\text{focus}}$ 与局部观察图 $G_q$ 时，**仅允许过滤目标观察图 $G_{\text{obs}}$ 中的已知事实**，严禁过滤测试集同查询下的其他真值边（杜绝 Test Siblings 泄漏）；
+   - 任何符号性假设闭包边 $(h, r, c)$ **绝不得**加入 $G_{\text{obs}}$ 或 $G_q$，也不得作为真实事实进入消息传递或输出子图；
+   - 严格遵守零样本 P0 纪律：**禁止在四张目标图的验证集上做超参网格搜索**，阶段二所有检索超参须事先全局固定并在报告中透明记录。
+3. **硬件与冒烟门控**：
+   - 全程监控显存（< 5.5 GB）与内存（RSS < 4 GB），禁止构建稠密大张量；
+   - 阶段一与阶段二均必须先实现并通过 `--smoke` 冒烟测试（每图 20 条查询，校验维度、零泄漏断言、除零边界、耗时与显存），确认无误后再运行完整四图实验。
+4. **实验诚实性**：完整保留全部原始 JSON、日志与失败/负结果，严禁挑选子集或隐藏不利消融项。
+
+---
+
+## 2. 阶段一：R2–R4 影响传播审计与冻结主干 Fidelity- / Fidelity+ 评测管道
+
+### 2.1 R2–R4 影响传播审计（T0–T4 诊断）
+在 `FBIngram_25` 上抽取 100 条固定测试查询（固定随机种子，保存 query_ids 便于复现），对比 P1 的 R2、R3、R4 检索产物：
+1. **T0 代码/缓存排雷**：打印并核对实际喂给评分器的子图边集合哈希与边数，确认不存在未裁剪图误读、缓存串用或分数未写回 Bug。
+2. **外围废边占比审计**：计算 R3 相对 R2 的新增事实集合 $\Delta E_q = E_{R3}(q) \setminus E_{R2}(q)$，统计其中**实际落在任意 $h \to c$（$c \in C_{12}$，最大 3 跳）有向简单路径上的边占比**：
+   $$\rho_{\mathrm{path}}(q) = \frac{|\Delta E_q \cap E_{\mathrm{candidate\text{-}path}}|}{|\Delta E_q|}$$
+3. **T0–T4 传导分布统计**：逐查询统计五态比例——`T0`（边未变）$\to$ `T1`（边变但候选路径集合未变）$\to$ `T2`（路径变但聚合特征未变）$\to$ `T3`（特征变但候选排序未变）$\to$ `T4`（候选排序改变）。
+
+### 2.2 路径聚合算子瓶颈诊断
+冻结现有 P1 的 R2 / R3 检索子图不变，仅将评分器的单条最佳路径聚合替换为以下四种形式并在 `FBIngram_25`（及四图抽样）对比 MRR 与高度数候选偏置：
+- $S_{\max}(c) = \max_{p \in P_c} U(p)$
+- $S_{\mathrm{sum}}(c) = \sum_{p \in P_c} U(p)$
+- $S_{\mathrm{lse}}(c) = \tau \log \sum_{p \in P_c} \exp(U(p)/\tau)$（固定 $\tau = 1.0$）
+- $S_{\mathrm{lse\text{-}norm}}(c) = \tau \log \left(\frac{1}{|P_c|}\sum_{p \in P_c} \exp(U(p)/\tau)\right)$
+
+### 2.3 冻结 MOTIF (B2+D\*) 反事实充分性（Fidelity-）与必要性（Fidelity+）管道
+这是后续所有检索器胜负的**唯一黄金标尺**，必须严格按以下口径实现：
+
+1. **关系表示与实体空间锁定**：
+   - 在完整观察图 $G_{\text{obs}}$ 上计算并冻结第一阶段关系超图表示 $Z_R^{\text{full}} = f_R(G_{\text{obs}})$；
+   - 冻结全部模型参数；
+   - **保留完整实体空间与原始实体 ID**，未出现在待测子图 $S_q$ 中的实体保留为孤立节点，严禁缩小评估候选空间。
+
+2. **关键防失真口径（D\* 发送端度数锚点固定）**：
+   - **主口径（`fixed_full_degree`）**：将实体传播边集替换为 $S_q$（充分性）或 $G_{\text{obs}} \setminus S_q$（必要性）时，**严格沿用完整观察图 $G_{\text{obs}}$ 的节点发送度数 $d_{\text{full}}(u)$ 与全图边权均值锚点 $\bar{w}_G$**，仅裁剪参与消息传递的边集合（注意：每个选中的事实及其对应逆向边须成对保留或成对删除）。这样可以避免在 32 边小图上重算度数导致的枢纽阻尼坍缩与 OOD 失真。
+   - **辅助压力测试（单独列报，不得混入主表）**：在 100 条抽样查询上额外运行两项敏感性检查——(a) `recomputed_subgraph_degree`（子图内重算 D\* 度数）；(b) `reencoded_hypergraph`（子图重编码关系超图），以透明报告 OOD 影响。
+
+3. **严格分层匹配的局部随机对照（杜绝“全图抽样稻草人”）**：
+   - 构造匹配随机子图 $R_q$ 时，**严禁在全图 $G_{\text{obs}}$ 均匀采样**；
+   - 必须限定在**同一查询的局部观察图 $G_q=(V_q, E_q)$ 内部采样**（$R_q \subseteq E_q, |R_q| = |S_q|$），并按边到查询头实体 $h$ 的最短跳数桶（1-hop / 2-hop / 3-hop 边数比例）进行分层匹配抽样（若某跳数桶余量不足则按邻近跳数补齐并记录偏差）。建议每条查询跑 1 个固定种子用于主表，并在抽样集上用 3 种子验证方差。
+
+4. **核心评测指标（全部采用标准 Filtered 排名口径）**：
+   - **充分性恢复率与损失（Fidelity-）**：
+     $$\Delta_{\mathrm{suff}}(S_q) = \mathrm{MRR}(G_{\mathrm{obs}}) - \mathrm{MRR}(S_q \mid Z_R^{\mathrm{full}}, d_{\mathrm{full}}), \qquad \mathrm{Rec}(S_q) = \frac{\mathrm{MRR}(S_q \mid Z_R^{\mathrm{full}}, d_{\mathrm{full}})}{\mathrm{MRR}(G_{\mathrm{obs}})}$$
+   - **必要性损失与净必要性增益（Fidelity+）**：
+     $$\Delta_{\mathrm{comp}}(S_q) = \mathrm{MRR}(G_{\mathrm{obs}}) - \mathrm{MRR}(G_{\mathrm{obs}} \setminus S_q \mid Z_R^{\mathrm{full}}, d_{\mathrm{full}})$$
+     $$\mathrm{NetComp}(S_q) = \Delta_{\mathrm{comp}}(S_q) - \Delta_{\mathrm{comp}}(R_q)$$
+     （$\mathrm{NetComp}(S_q)$ 越大且配对 95% Bootstrap CI 严格 $>0$，说明选出的 32 条边相对同局部同跳数随机边越不可替代。）
+   - **辅助结构保真指标**：真实答案路径保留率（Gold-Path Recall）、Top-10 候选排名一致性（Spearman / Overlap@10）、子图压缩比（$|S_q|/|G_q|$）、单查询检索耗时（ms）。
+
+> **阶段一检验点**：先在四图上用上述管道评估 P1 已有方法（`G_q` 上界、`Local-Rand`、`R0`、`R1`、`R2`、`R3-Old`、`R4`），确认 Fidelity- / Fidelity+ 管道逻辑无误且能复现全图 B2+D\* 基线 MRR（FBIngram_25 ≈ 0.3769, WN18RR ≈ 0.6703, FB15k237 ≈ 0.4246, NELL ≈ 0.7706）。
+
+---
+
+## 3. 阶段二：实体级模体接地 + 候选对比判别与 PCST 存废决战
+
+在阶段一评测管道就绪后，对检索模块实施三项核心重构，并严格对齐 **32 条有向观测事实预算**（另附 16 / 48 预算敏感性测试）。
+
+### 3.1 重构一：1/2/3 跳实体级闭合模体接地（取代全局关系级奖励）
+仅在当前查询的局部有向观察图 $G_q$（沿用 `max_hops=3, max_local_nodes=300, max_local_edges=800`）中，枚举连接头实体 $h$ 与聚焦竞争候选池 $C_{\text{focus}}$ 中各候选 $c$ 的有向简单路径 $p: h \xrightarrow{r_1} v_1 \dots \xrightarrow{r_k} c$（$k \le 3$，每对 $(h, c)$ 设合理路径上限如 Top-16 条防组合爆炸）。
+
+将待预测三元组 $(h, r, c)$ 视为**纯符号性假设闭合边**，按路径跳数执行与 MOTIF 7 类模体（3 类二元 + 4 类三元 `TFH/TFT/HFT/HFH`）严格一致的角色匹配（**严禁把 2 跳路径粗暴全算三元，也严禁让 3 跳路径静默归零**）：
+- **1 跳路径** $h \xrightarrow{r_1} c$ 配合 $(h, r, c)$：匹配共享头实体 $h$ 的二元模体 `HH(r, r_1)` 与共享尾实体 $c$ 的二元模体 `TT(r, r_1)`（及对应规范化逆关系映射）；
+- **2 跳路径** $h \xrightarrow{r_1} v_1 \xrightarrow{r_2} c$ 配合 $(h, r, c)$：精确检查 $(h, r_1, v_1)$、$(v_1, r_2, c)$ 与假设边 $(h, r, c)$ 的实际有向连接角色，匹配 MOTIF 中对应共享 $(h, v_1, c)$ 角色的唯一合法三元模体（以及对应的二元子模体）；
+- **3 跳路径** $h \xrightarrow{r_1} v_1 \xrightarrow{r_2} v_2 \xrightarrow{r_3} c$ 配合 $(h, r, c)$：因涉及 4 条关系超出三元阶数，显式拆解为三部分加权组合——
+  1. 路径自身的三元连续子模体角色匹配 $m_{\text{int}}(r_1, r_2, r_3)$；
+  2. 首端与查询关系 $r$ 在 $h$ 处锚定的重叠模体（如 $(r, r_1)$ 二元或 $(r, r_1, r_2)$ 三元开放模体）；
+  3. 尾端与查询关系 $r$ 在 $c$ 处锚定的重叠模体（如 $(r_3, r)$ 二元或 $(r_2, r_3, r)$ 三元开放模体）；
+  并乘以跳数衰减因子 $\lambda_{\text{hop}}(k) = \gamma_{\text{hop}}^{k-1}$（固定 $\gamma_{\text{hop}} = 0.85$）。
+
+由此定义单条路径的**实体级接地模体得分**：
+$$G_{\mathrm{motif}}(p, q) = \lambda_{\mathrm{hop}}(|p|) \cdot \frac{1}{|\mathcal{M}_{\mathrm{valid}}(p, q)| + \epsilon} \sum_{m \in \mathcal{M}_{\mathrm{valid}}(p, q)} \Big( \alpha_g \, g_{\mathrm{B2}}(m) + (1 - \alpha_g) \, \tilde{s}_{\mathrm{excl}}(m) \Big)$$
+（其中 $g_{\mathrm{B2}}(m)$ 为冻结 B2 超边门控权重，$\tilde{s}_{\mathrm{excl}}(m)$ 为目标观察图本土 1D-PMI 排他度签名；请在代码里同时支持纯 B2 门控与 B2+本土排他度配置，主配置事先固定如 $\alpha_g=0.5$ 并在消融中检验）。
+**不在任何有效闭合路径 $h \to c$（$c \in C_{\text{focus}}$）上的外围边，其接地模体奖励严格置为 0。**
+
+### 3.2 重构二：废除 Top-12 全覆盖保底，引入分差聚焦竞争池 + 候选对比判别 + 纯发送端枢纽惩罚
+1. **分差聚焦竞争池 $C_{\text{focus}}$（取代强制 Top-12 保底）**：
+   - 利用冻结 B2+D\* 的原始预测分数 $s_0(c)$，记榜首为 $c_1$、第二名为 $c_2$、榜首分差 $\Delta_{1,2} = s_0(c_1) - s_0(c_2)$；
+   - 构造紧凑竞争池（固定规则，不按目标图调参）：取 Top-5 实体作为核心锚点，并从第 6–30 名中纳入分差接近（如 $s_0(c_1) - s_0(c) \le \max(2.0, 2.5 \Delta_{1,2})$）或存在强 1–2 跳接地路径的挑战者，总上限截断为 $|C_{\text{focus}}| \le 8$；
+   - 为每个竞争候选计算归一化竞争权重：
+     $$w_{\mathrm{comp}}(c) = \frac{\exp\big(-(s_0(c_1) - s_0(c)) / \tau_m\big)}{\sum_{c' \in C_{\mathrm{focus}}} \exp\big(-(s_0(c_1) - s_0(c')) / \tau_m\big)}, \quad \tau_m = 1.0$$
+2. **候选对比判别度（Contrastive / Discriminative Weighting）**：
+   - 核心原则：如果一条边或子路径以几乎相同的强度同时支撑 $C_{\text{focus}}$ 中的多个竞争候选，它对区分谁是真正答案几乎没有增益；有限的 32 条预算应优先倾斜给能**拉大高混淆竞争对差距的独占/高对比模体路径**。
+   - 对局部闭合路径并集中的每条有向边 $e=(u, r', v)$，统计其支撑的竞争候选集合 $C_{\mathrm{supp}}(e) = \{c \in C_{\mathrm{focus}} : \exists p \in \mathcal{P}_{h \to c},\, e \in E(p)\}$，定义边级对比独占因子：
+     $$\phi_{\mathrm{contrast}}(e) = \frac{1}{\big(|C_{\mathrm{supp}}(e)|\big)^{\eta_c}} \qquad (\text{固定 } \eta_c = 1.0)$$
+   - 对支撑特定候选 $c$ 的路径 $p$，定义路径级对比接地效用：
+     $$u_{\mathrm{path}}(p, c, q) = w_{\mathrm{comp}}(c) \cdot G_{\mathrm{motif}}(p, q) \cdot \left( \frac{1}{|E(p)|} \sum_{e \in E(p)} \phi_{\mathrm{contrast}}(e) \right)$$
+3. **非对称枢纽惩罚（严守 D\* 结论）**：
+   - 节点/边枢纽成本**仅允许作用于非候选中间节点或边的发送端**（$u \notin C_{\text{focus}} \cup \{h\}$），例如 $c_{\mathrm{hub}}(e) = \mathbb{I}(u \notin C_{\text{focus}} \cup \{h\}) \cdot \log(1 + d_{\mathrm{out}}^{\mathrm{obs}}(u))$；
+   - **所有候选实体 $c \in C_{\text{focus}}$ 自身的接收端度数惩罚严格强制为 0**，严防误伤高度数真实答案。
+
+### 3.3 重构三：Grounded-PCST vs. Direct-Path 32 边正面决战
+在完全相同的四张开发图（`FBIngram_25` 1,000 查询、`WN18RRInductive_v1` 746 查询、`FB15k237Inductive_v1` 200 查询、`NELLInductive_v1` 200 查询）、相同的局部图 $G_q$ 与相同的 **32 条有向事实预算** 下，对比以下 6 组方法：
+
+1. `Local-Rand`：局部图 $G_q$ 内按跳数分层匹配的随机 32 边子图；
+2. `R0-PPR`：P1 查询感知 PPR 选出的 Top-32 边；
+3. `R1-Vanilla-PCST`：P1 普通有根 PCST；
+4. `R3-Old-PCST`：P1 全局 B2 关系边奖 + Top-12 保底 PCST；
+5. `Grounded-PCST`：将 3.1–3.2 的实体级接地模体分与对比判别分聚合到对应有向边上（外围边奖为 0），取消 Top-12 强制全保底，结合发送端枢纽成本，经由 `pcst_fast` 求解并映射回有向事实（严格截断至 32 条）；
+6. `Direct-Path`（**完全移除 PCST 求解器**）：基于预算约束的**次模贪心有向闭合路径选择**：
+   - 定义当前已选有向边集 $S$（$|S| \le B = 32$）诱导出的全部完整闭合路径集合 $\mathcal{P}(S) = \{p \in \mathcal{P}_{\text{all}} : E(p) \subseteq S\}$，并定义带边际递减的候选覆盖集合效用函数：
+     $$U(S, q) = \sum_{c \in C_{\mathrm{focus}}} \log\left( 1 + \sum_{p \in \mathcal{P}(S) \cap \mathcal{P}_{h \to c}} u_{\mathrm{path}}(p, c, q) \right) - \lambda_{\mathrm{hub}} \sum_{e \in S} c_{\mathrm{hub}}(e)$$
+   - 每轮贪心迭代前，**强制执行除零防线**：将所有满足 $E(p) \subseteq S$ 的路径视作**零成本自动覆盖**并移出待选路径池；对剩余路径 $p$（此时必满足 $|E(p) \setminus S| \ge 1$ 且 $|S \cup E(p)| \le B$），按单位新增边边际增益最大化选取：
+     $$p^* = \arg\max_{p:\, |S \cup E(p)| \le B} \frac{U(S \cup E(p), q) - U(S, q)}{|E(p) \setminus S|}$$
+   - 更新 $S \leftarrow S \cup E(p^*)$，直至预算耗尽或无正增益合法路径。若此时 $|S| < B$ 且存在剩余预算，按接地+对比得分补齐至预算或诚实记录实际保留边数（两种口径须在报告中注明）。
+
+**必做关键消融（在四图上用同一 Fidelity- / Fidelity+ 管道验证创新点来源）**：
+- `Direct-Path w/o Grounding`（退回全局 B2 边权，验证实体级模体接地的独立贡献）；
+- `Direct-Path w/o Contrastive`（令 $\phi_{\mathrm{contrast}}(e) \equiv 1$，验证候选对比判别的独立贡献）；
+- `Direct-Path w/o Margin-Focus`（退回 Top-12 均匀权重，验证分差聚焦池的独立贡献）；
+- 预算敏感性曲线：$B \in \{16, 32, 48\}$ 下对比 `R3-Old-PCST`、`Grounded-PCST`、`Direct-Path` 的 Fidelity- 恢复率。
+
+---
+
+## 4. PCST 存废决策门与交付清单
+
+### 4.1 统计检验与决策规则
+对所有核心指标（$\mathrm{Rec}(S_q)$、$\Delta_{\mathrm{suff}}$、$\mathrm{NetComp}(S_q)$）计算 **2,000 次配对 Bootstrap 95% 置信区间**，重点输出 `Direct-Path - Grounded-PCST`、`Direct-Path - R3-Old-PCST` 与 `Grounded-PCST - R3-Old-PCST` 的配对差异表：
+- **砍掉 PCST（锁定 `Direct-Path`）条件**：在四图宏平均上，`Direct-Path` 在 Fidelity- 恢复率 $\mathrm{Rec}(S_q)$ 与净必要性 $\mathrm{NetComp}(S_q)$ 上**高于 `Grounded-PCST`，或二者统计无显著差异**（配对 95% CI 跨零，或宏平均差距 $< 0.005$），且 `Direct-Path` 实现更简洁、天然保持有向性、推理延迟更低。
+- **保留 PCST 条件**：仅当 `Grounded-PCST` 在至少 3/4 图谱及四图宏平均上相对 `Direct-Path` 取得配对 95% CI 严格大于 0 的稳定胜出。
+
+### 4.2 必须产出的文件
+1. 完整可复现代码：放入 `experiments/motif_pcst_structural_p2/`，包含 `--smoke` 与全量运行入口脚本及固定配置文件；
+2. 阶段一与阶段二合并实验报告：`experiments/motif_pcst_structural_p2/report_p2_fidelity_and_pcst_decision.md`，必须包含：
+   - 阶段一 T0–T4 审计结果、$\rho_{\mathrm{path}}(q)$ 统计及路径聚合对比表；
+   - 阶段一与阶段二完整的四图主表（Fidelity- 恢复率、$\Delta_{\mathrm{suff}}$、Fidelity+ $\Delta_{\mathrm{comp}}$、$\mathrm{NetComp}$、Gold-Path Recall、Top-10 一致性、耗时、平均保留边数）；
+   - 配对 Bootstrap 差异表与三大机制消融表（w/o Grounding / w/o Contrastive / w/o Margin-Focus）；
+   - 预算 $B \in \{16, 32, 48\}$ 对比表与 D\* 重算度数/重编码超图辅助压力测试附录；
+   - 明确的 **PCST 存废决策结论** 与下一步对接 KRLM 混合记忆的接口建议。
+3. 原始指标 JSON 与每查询诊断明细（用于后续画图与论文复核）。
+
+请先阅读仓库中 `experiments/motif_pcst_structural_p1/` 下的现有代码结构，输出简要实现方案与测试计划，先通过 `--smoke` 冒烟验证，确认无 Bug、无泄漏、显存正常后立即启动全量实验。

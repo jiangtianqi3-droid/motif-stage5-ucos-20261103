@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-11",
+  "source_files_hash_verified": 407,
+  "source_bytes": 3136620,
+  "maximum_source_file_bytes": 83651,
+  "python_syntax_files": 292,
+  "json_parse_files": 13,
+  "shell_syntax_files": 21,
+  "shell_errors": [],
+  "secret_pattern_findings": [],
+  "credential_values_recorded": false,
+  "model_parameter_files_included": 0,
+  "dataset_or_cache_files_included": 0,
+  "source_files_byte_identical": true,
+  "scope": "Static code publication checks only; no dependency installation, model loading, GPU inference or training.",
+  "known_runtime_issue": "train_krlm_real_label.py requests official_pt injection mode, which the included injection_plan rejects."
+}

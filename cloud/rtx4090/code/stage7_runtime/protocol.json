@@ -1,0 +1,1036 @@
+{
+  "stage": "7",
+  "created_at": "2026-11-06T13:24:25.260390+08:00",
+  "training_steps": 0,
+  "sources": [
+    "fb15k237_train",
+    "wn18rr_train",
+    "codex_medium_train"
+  ],
+  "source_queries": 512,
+  "selection": "equal-source macro filtered bidirectional MRR only; all choices locked before target evaluation; no target adaptation",
+  "static_grid": [
+    {
+      "kind": "B0",
+      "alpha": 0.0,
+      "gamma": 0.0,
+      "anchor": false
+    },
+    {
+      "kind": "U-Scale",
+      "c": 0.5,
+      "alpha": 1.0,
+      "anchor": false
+    },
+    {
+      "kind": "U-Scale",
+      "c": 0.65,
+      "alpha": 1.0,
+      "anchor": false
+    },
+    {
+      "kind": "U-Scale",
+      "c": 0.75,
+      "alpha": 1.0,
+      "anchor": false
+    },
+    {
+      "kind": "U-Scale",
+      "c": 0.85,
+      "alpha": 1.0,
+      "anchor": false
+    },
+    {
+      "kind": "U-Scale",
+      "c": 0.95,
+      "alpha": 1.0,
+      "anchor": false
+    },
+    {
+      "kind": "D1",
+      "gamma": 0.25,
+      "alpha": 0.05,
+      "anchor": false
+    },
+    {
+      "kind": "D1",
+      "gamma": 0.25,
+      "alpha": 0.1,
+      "anchor": false
+    },
+    {
+      "kind": "D1",
+      "gamma": 0.25,
+      "alpha": 0.2,
+      "anchor": false
+    },
+    {
+      "kind": "D1",
+      "gamma": 0.25,
+      "alpha": 0.4,
+      "anchor": false
+    },
+    {
+      "kind": "D1",
+      "gamma": 0.5,
+      "alpha": 0.05,
+      "anchor": false
+    },
+    {
+      "kind": "D1",
+      "gamma": 0.5,
+      "alpha": 0.1,
+      "anchor": false
+    },
+    {
+      "kind": "D1",
+      "gamma": 0.5,
+      "alpha": 0.2,
+      "anchor": false
+    },
+    {
+      "kind": "D1",
+      "gamma": 0.5,
+      "alpha": 0.4,
+      "anchor": false
+    },
+    {
+      "kind": "D1",
+      "gamma": 1.0,
+      "alpha": 0.05,
+      "anchor": false
+    },
+    {
+      "kind": "D1",
+      "gamma": 1.0,
+      "alpha": 0.1,
+      "anchor": false
+    },
+    {
+      "kind": "D1",
+      "gamma": 1.0,
+      "alpha": 0.2,
+      "anchor": false
+    },
+    {
+      "kind": "D1",
+      "gamma": 1.0,
+      "alpha": 0.4,
+      "anchor": false
+    },
+    {
+      "kind": "D2",
+      "gamma": 0.25,
+      "alpha": 0.05,
+      "anchor": false
+    },
+    {
+      "kind": "D2",
+      "gamma": 0.25,
+      "alpha": 0.1,
+      "anchor": false
+    },
+    {
+      "kind": "D2",
+      "gamma": 0.25,
+      "alpha": 0.2,
+      "anchor": false
+    },
+    {
+      "kind": "D2",
+      "gamma": 0.25,
+      "alpha": 0.4,
+      "anchor": false
+    },
+    {
+      "kind": "D2",
+      "gamma": 0.5,
+      "alpha": 0.05,
+      "anchor": false
+    },
+    {
+      "kind": "D2",
+      "gamma": 0.5,
+      "alpha": 0.1,
+      "anchor": false
+    },
+    {
+      "kind": "D2",
+      "gamma": 0.5,
+      "alpha": 0.2,
+      "anchor": false
+    },
+    {
+      "kind": "D2",
+      "gamma": 0.5,
+      "alpha": 0.4,
+      "anchor": false
+    },
+    {
+      "kind": "D2",
+      "gamma": 1.0,
+      "alpha": 0.05,
+      "anchor": false
+    },
+    {
+      "kind": "D2",
+      "gamma": 1.0,
+      "alpha": 0.1,
+      "anchor": false
+    },
+    {
+      "kind": "D2",
+      "gamma": 1.0,
+      "alpha": 0.2,
+      "anchor": false
+    },
+    {
+      "kind": "D2",
+      "gamma": 1.0,
+      "alpha": 0.4,
+      "anchor": false
+    },
+    {
+      "kind": "D2-Formula",
+      "gamma": 0.25,
+      "alpha": 0.05,
+      "anchor": false
+    },
+    {
+      "kind": "D2-Formula",
+      "gamma": 0.25,
+      "alpha": 0.1,
+      "anchor": false
+    },
+    {
+      "kind": "D2-Formula",
+      "gamma": 0.25,
+      "alpha": 0.2,
+      "anchor": false
+    },
+    {
+      "kind": "D2-Formula",
+      "gamma": 0.25,
+      "alpha": 0.4,
+      "anchor": false
+    },
+    {
+      "kind": "D2-Formula",
+      "gamma": 0.5,
+      "alpha": 0.05,
+      "anchor": false
+    },
+    {
+      "kind": "D2-Formula",
+      "gamma": 0.5,
+      "alpha": 0.1,
+      "anchor": false
+    },
+    {
+      "kind": "D2-Formula",
+      "gamma": 0.5,
+      "alpha": 0.2,
+      "anchor": false
+    },
+    {
+      "kind": "D2-Formula",
+      "gamma": 0.5,
+      "alpha": 0.4,
+      "anchor": false
+    },
+    {
+      "kind": "D2-Formula",
+      "gamma": 0.75,
+      "alpha": 0.05,
+      "anchor": false
+    },
+    {
+      "kind": "D2-Formula",
+      "gamma": 0.75,
+      "alpha": 0.1,
+      "anchor": false
+    },
+    {
+      "kind": "D2-Formula",
+      "gamma": 0.75,
+      "alpha": 0.2,
+      "anchor": false
+    },
+    {
+      "kind": "D2-Formula",
+      "gamma": 0.75,
+      "alpha": 0.4,
+      "anchor": false
+    },
+    {
+      "kind": "D-Sender",
+      "gamma": 0.25,
+      "alpha": 0.05,
+      "anchor": false
+    },
+    {
+      "kind": "D-Sender",
+      "gamma": 0.25,
+      "alpha": 0.1,
+      "anchor": false
+    },
+    {
+      "kind": "D-Sender",
+      "gamma": 0.25,
+      "alpha": 0.2,
+      "anchor": false
+    },
+    {
+      "kind": "D-Sender",
+      "gamma": 0.25,
+      "alpha": 0.4,
+      "anchor": false
+    },
+    {
+      "kind": "D-Sender",
+      "gamma": 0.5,
+      "alpha": 0.05,
+      "anchor": false
+    },
+    {
+      "kind": "D-Sender",
+      "gamma": 0.5,
+      "alpha": 0.1,
+      "anchor": false
+    },
+    {
+      "kind": "D-Sender",
+      "gamma": 0.5,
+      "alpha": 0.2,
+      "anchor": false
+    },
+    {
+      "kind": "D-Sender",
+      "gamma": 0.5,
+      "alpha": 0.4,
+      "anchor": false
+    },
+    {
+      "kind": "D-Sender",
+      "gamma": 0.75,
+      "alpha": 0.05,
+      "anchor": false
+    },
+    {
+      "kind": "D-Sender",
+      "gamma": 0.75,
+      "alpha": 0.1,
+      "anchor": false
+    },
+    {
+      "kind": "D-Sender",
+      "gamma": 0.75,
+      "alpha": 0.2,
+      "anchor": false
+    },
+    {
+      "kind": "D-Sender",
+      "gamma": 0.75,
+      "alpha": 0.4,
+      "anchor": false
+    },
+    {
+      "kind": "D-Sender",
+      "gamma": 1.0,
+      "alpha": 0.05,
+      "anchor": false
+    },
+    {
+      "kind": "D-Sender",
+      "gamma": 1.0,
+      "alpha": 0.1,
+      "anchor": false
+    },
+    {
+      "kind": "D-Sender",
+      "gamma": 1.0,
+      "alpha": 0.2,
+      "anchor": false
+    },
+    {
+      "kind": "D-Sender",
+      "gamma": 1.0,
+      "alpha": 0.4,
+      "anchor": false
+    },
+    {
+      "kind": "D2-L5",
+      "gamma": 0.25,
+      "alpha": 0.05,
+      "anchor": false
+    },
+    {
+      "kind": "D2-L5",
+      "gamma": 0.25,
+      "alpha": 0.1,
+      "anchor": false
+    },
+    {
+      "kind": "D2-L5",
+      "gamma": 0.25,
+      "alpha": 0.2,
+      "anchor": false
+    },
+    {
+      "kind": "D2-L5",
+      "gamma": 0.25,
+      "alpha": 0.4,
+      "anchor": false
+    },
+    {
+      "kind": "D2-L5",
+      "gamma": 0.5,
+      "alpha": 0.05,
+      "anchor": false
+    },
+    {
+      "kind": "D2-L5",
+      "gamma": 0.5,
+      "alpha": 0.1,
+      "anchor": false
+    },
+    {
+      "kind": "D2-L5",
+      "gamma": 0.5,
+      "alpha": 0.2,
+      "anchor": false
+    },
+    {
+      "kind": "D2-L5",
+      "gamma": 0.5,
+      "alpha": 0.4,
+      "anchor": false
+    },
+    {
+      "kind": "D2-L5",
+      "gamma": 1.0,
+      "alpha": 0.05,
+      "anchor": false
+    },
+    {
+      "kind": "D2-L5",
+      "gamma": 1.0,
+      "alpha": 0.1,
+      "anchor": false
+    },
+    {
+      "kind": "D2-L5",
+      "gamma": 1.0,
+      "alpha": 0.2,
+      "anchor": false
+    },
+    {
+      "kind": "D2-L5",
+      "gamma": 1.0,
+      "alpha": 0.4,
+      "anchor": false
+    },
+    {
+      "kind": "D-Asym",
+      "gamma1": 0.5,
+      "gamma2": 0.15,
+      "alpha": 0.05,
+      "anchor": false
+    },
+    {
+      "kind": "D-Asym",
+      "gamma1": 0.5,
+      "gamma2": 0.15,
+      "alpha": 0.1,
+      "anchor": false
+    },
+    {
+      "kind": "D-Asym",
+      "gamma1": 0.5,
+      "gamma2": 0.15,
+      "alpha": 0.2,
+      "anchor": false
+    },
+    {
+      "kind": "D-Asym",
+      "gamma1": 0.5,
+      "gamma2": 0.15,
+      "alpha": 0.4,
+      "anchor": false
+    },
+    {
+      "kind": "D-Asym",
+      "gamma1": 0.75,
+      "gamma2": 0.15,
+      "alpha": 0.05,
+      "anchor": false
+    },
+    {
+      "kind": "D-Asym",
+      "gamma1": 0.75,
+      "gamma2": 0.15,
+      "alpha": 0.1,
+      "anchor": false
+    },
+    {
+      "kind": "D-Asym",
+      "gamma1": 0.75,
+      "gamma2": 0.15,
+      "alpha": 0.2,
+      "anchor": false
+    },
+    {
+      "kind": "D-Asym",
+      "gamma1": 0.75,
+      "gamma2": 0.15,
+      "alpha": 0.4,
+      "anchor": false
+    },
+    {
+      "kind": "D1",
+      "gamma": 0.25,
+      "alpha": 0.05,
+      "anchor": true
+    },
+    {
+      "kind": "D1",
+      "gamma": 0.25,
+      "alpha": 0.1,
+      "anchor": true
+    },
+    {
+      "kind": "D1",
+      "gamma": 0.25,
+      "alpha": 0.2,
+      "anchor": true
+    },
+    {
+      "kind": "D1",
+      "gamma": 0.25,
+      "alpha": 0.4,
+      "anchor": true
+    },
+    {
+      "kind": "D1",
+      "gamma": 0.5,
+      "alpha": 0.05,
+      "anchor": true
+    },
+    {
+      "kind": "D1",
+      "gamma": 0.5,
+      "alpha": 0.1,
+      "anchor": true
+    },
+    {
+      "kind": "D1",
+      "gamma": 0.5,
+      "alpha": 0.2,
+      "anchor": true
+    },
+    {
+      "kind": "D1",
+      "gamma": 0.5,
+      "alpha": 0.4,
+      "anchor": true
+    },
+    {
+      "kind": "D1",
+      "gamma": 1.0,
+      "alpha": 0.05,
+      "anchor": true
+    },
+    {
+      "kind": "D1",
+      "gamma": 1.0,
+      "alpha": 0.1,
+      "anchor": true
+    },
+    {
+      "kind": "D1",
+      "gamma": 1.0,
+      "alpha": 0.2,
+      "anchor": true
+    },
+    {
+      "kind": "D1",
+      "gamma": 1.0,
+      "alpha": 0.4,
+      "anchor": true
+    },
+    {
+      "kind": "D2",
+      "gamma": 0.25,
+      "alpha": 0.05,
+      "anchor": true
+    },
+    {
+      "kind": "D2",
+      "gamma": 0.25,
+      "alpha": 0.1,
+      "anchor": true
+    },
+    {
+      "kind": "D2",
+      "gamma": 0.25,
+      "alpha": 0.2,
+      "anchor": true
+    },
+    {
+      "kind": "D2",
+      "gamma": 0.25,
+      "alpha": 0.4,
+      "anchor": true
+    },
+    {
+      "kind": "D2",
+      "gamma": 0.5,
+      "alpha": 0.05,
+      "anchor": true
+    },
+    {
+      "kind": "D2",
+      "gamma": 0.5,
+      "alpha": 0.1,
+      "anchor": true
+    },
+    {
+      "kind": "D2",
+      "gamma": 0.5,
+      "alpha": 0.2,
+      "anchor": true
+    },
+    {
+      "kind": "D2",
+      "gamma": 0.5,
+      "alpha": 0.4,
+      "anchor": true
+    },
+    {
+      "kind": "D2",
+      "gamma": 1.0,
+      "alpha": 0.05,
+      "anchor": true
+    },
+    {
+      "kind": "D2",
+      "gamma": 1.0,
+      "alpha": 0.1,
+      "anchor": true
+    },
+    {
+      "kind": "D2",
+      "gamma": 1.0,
+      "alpha": 0.2,
+      "anchor": true
+    },
+    {
+      "kind": "D2",
+      "gamma": 1.0,
+      "alpha": 0.4,
+      "anchor": true
+    },
+    {
+      "kind": "D2-Formula",
+      "gamma": 0.25,
+      "alpha": 0.05,
+      "anchor": true
+    },
+    {
+      "kind": "D2-Formula",
+      "gamma": 0.25,
+      "alpha": 0.1,
+      "anchor": true
+    },
+    {
+      "kind": "D2-Formula",
+      "gamma": 0.25,
+      "alpha": 0.2,
+      "anchor": true
+    },
+    {
+      "kind": "D2-Formula",
+      "gamma": 0.25,
+      "alpha": 0.4,
+      "anchor": true
+    },
+    {
+      "kind": "D2-Formula",
+      "gamma": 0.5,
+      "alpha": 0.05,
+      "anchor": true
+    },
+    {
+      "kind": "D2-Formula",
+      "gamma": 0.5,
+      "alpha": 0.1,
+      "anchor": true
+    },
+    {
+      "kind": "D2-Formula",
+      "gamma": 0.5,
+      "alpha": 0.2,
+      "anchor": true
+    },
+    {
+      "kind": "D2-Formula",
+      "gamma": 0.5,
+      "alpha": 0.4,
+      "anchor": true
+    },
+    {
+      "kind": "D2-Formula",
+      "gamma": 0.75,
+      "alpha": 0.05,
+      "anchor": true
+    },
+    {
+      "kind": "D2-Formula",
+      "gamma": 0.75,
+      "alpha": 0.1,
+      "anchor": true
+    },
+    {
+      "kind": "D2-Formula",
+      "gamma": 0.75,
+      "alpha": 0.2,
+      "anchor": true
+    },
+    {
+      "kind": "D2-Formula",
+      "gamma": 0.75,
+      "alpha": 0.4,
+      "anchor": true
+    },
+    {
+      "kind": "D-Sender",
+      "gamma": 0.25,
+      "alpha": 0.05,
+      "anchor": true
+    },
+    {
+      "kind": "D-Sender",
+      "gamma": 0.25,
+      "alpha": 0.1,
+      "anchor": true
+    },
+    {
+      "kind": "D-Sender",
+      "gamma": 0.25,
+      "alpha": 0.2,
+      "anchor": true
+    },
+    {
+      "kind": "D-Sender",
+      "gamma": 0.25,
+      "alpha": 0.4,
+      "anchor": true
+    },
+    {
+      "kind": "D-Sender",
+      "gamma": 0.5,
+      "alpha": 0.05,
+      "anchor": true
+    },
+    {
+      "kind": "D-Sender",
+      "gamma": 0.5,
+      "alpha": 0.1,
+      "anchor": true
+    },
+    {
+      "kind": "D-Sender",
+      "gamma": 0.5,
+      "alpha": 0.2,
+      "anchor": true
+    },
+    {
+      "kind": "D-Sender",
+      "gamma": 0.5,
+      "alpha": 0.4,
+      "anchor": true
+    },
+    {
+      "kind": "D-Sender",
+      "gamma": 0.75,
+      "alpha": 0.05,
+      "anchor": true
+    },
+    {
+      "kind": "D-Sender",
+      "gamma": 0.75,
+      "alpha": 0.1,
+      "anchor": true
+    },
+    {
+      "kind": "D-Sender",
+      "gamma": 0.75,
+      "alpha": 0.2,
+      "anchor": true
+    },
+    {
+      "kind": "D-Sender",
+      "gamma": 0.75,
+      "alpha": 0.4,
+      "anchor": true
+    },
+    {
+      "kind": "D-Sender",
+      "gamma": 1.0,
+      "alpha": 0.05,
+      "anchor": true
+    },
+    {
+      "kind": "D-Sender",
+      "gamma": 1.0,
+      "alpha": 0.1,
+      "anchor": true
+    },
+    {
+      "kind": "D-Sender",
+      "gamma": 1.0,
+      "alpha": 0.2,
+      "anchor": true
+    },
+    {
+      "kind": "D-Sender",
+      "gamma": 1.0,
+      "alpha": 0.4,
+      "anchor": true
+    },
+    {
+      "kind": "D2-L5",
+      "gamma": 0.25,
+      "alpha": 0.05,
+      "anchor": true
+    },
+    {
+      "kind": "D2-L5",
+      "gamma": 0.25,
+      "alpha": 0.1,
+      "anchor": true
+    },
+    {
+      "kind": "D2-L5",
+      "gamma": 0.25,
+      "alpha": 0.2,
+      "anchor": true
+    },
+    {
+      "kind": "D2-L5",
+      "gamma": 0.25,
+      "alpha": 0.4,
+      "anchor": true
+    },
+    {
+      "kind": "D2-L5",
+      "gamma": 0.5,
+      "alpha": 0.05,
+      "anchor": true
+    },
+    {
+      "kind": "D2-L5",
+      "gamma": 0.5,
+      "alpha": 0.1,
+      "anchor": true
+    },
+    {
+      "kind": "D2-L5",
+      "gamma": 0.5,
+      "alpha": 0.2,
+      "anchor": true
+    },
+    {
+      "kind": "D2-L5",
+      "gamma": 0.5,
+      "alpha": 0.4,
+      "anchor": true
+    },
+    {
+      "kind": "D2-L5",
+      "gamma": 1.0,
+      "alpha": 0.05,
+      "anchor": true
+    },
+    {
+      "kind": "D2-L5",
+      "gamma": 1.0,
+      "alpha": 0.1,
+      "anchor": true
+    },
+    {
+      "kind": "D2-L5",
+      "gamma": 1.0,
+      "alpha": 0.2,
+      "anchor": true
+    },
+    {
+      "kind": "D2-L5",
+      "gamma": 1.0,
+      "alpha": 0.4,
+      "anchor": true
+    },
+    {
+      "kind": "D-Asym",
+      "gamma1": 0.5,
+      "gamma2": 0.15,
+      "alpha": 0.05,
+      "anchor": true
+    },
+    {
+      "kind": "D-Asym",
+      "gamma1": 0.5,
+      "gamma2": 0.15,
+      "alpha": 0.1,
+      "anchor": true
+    },
+    {
+      "kind": "D-Asym",
+      "gamma1": 0.5,
+      "gamma2": 0.15,
+      "alpha": 0.2,
+      "anchor": true
+    },
+    {
+      "kind": "D-Asym",
+      "gamma1": 0.5,
+      "gamma2": 0.15,
+      "alpha": 0.4,
+      "anchor": true
+    },
+    {
+      "kind": "D-Asym",
+      "gamma1": 0.75,
+      "gamma2": 0.15,
+      "alpha": 0.05,
+      "anchor": true
+    },
+    {
+      "kind": "D-Asym",
+      "gamma1": 0.75,
+      "gamma2": 0.15,
+      "alpha": 0.1,
+      "anchor": true
+    },
+    {
+      "kind": "D-Asym",
+      "gamma1": 0.75,
+      "gamma2": 0.15,
+      "alpha": 0.2,
+      "anchor": true
+    },
+    {
+      "kind": "D-Asym",
+      "gamma1": 0.75,
+      "gamma2": 0.15,
+      "alpha": 0.4,
+      "anchor": true
+    }
+  ],
+  "query_grid": {
+    "alpha_max": [
+      0.3,
+      0.5
+    ],
+    "kappa": [
+      2.0,
+      5.0
+    ],
+    "tau": [
+      0.0,
+      0.5,
+      1.0
+    ],
+    "hard": true
+  },
+  "query_base": "source-best nonconstant static structural operator; select query gate on same source validation only",
+  "Dstar": "source-best of static grid, B0 and query grid; one shared config transferred unchanged to every backbone and seed",
+  "tie": "within 1e-12 choose smaller alpha, then config canonical hash",
+  "degree": "new operators d=augmented effective incoming count; inverse paired: original incidence total; legacy D2 uses augmented in+out and gamma/2 per side",
+  "mean_anchor": "global observation edge arithmetic mean, duplicates included; only edge messages scaled, boundary unscaled",
+  "dynamic_gate": "population mean/std of log1p augmented incoming over all graph nodes; h from native negative_sample_to_tail",
+  "evaluation_batch": {
+    "source": 4,
+    "target": 16
+  },
+  "batch_policy": "fixed across all methods, fail rather than silently change after baseline",
+  "seeds": [
+    1024,
+    2026,
+    3407
+  ],
+  "targets": [
+    [
+      "locked",
+      "NELLInductive_v2"
+    ],
+    [
+      "locked",
+      "NELLInductive_v3"
+    ],
+    [
+      "locked",
+      "NELLInductive_v4"
+    ],
+    [
+      "locked",
+      "NLIngram_50"
+    ],
+    [
+      "historical",
+      "NELLInductive_v1"
+    ],
+    [
+      "historical",
+      "NLIngram_25"
+    ],
+    [
+      "historical",
+      "FB15k237Inductive_v1"
+    ],
+    [
+      "historical",
+      "WN18RRInductive_v1"
+    ],
+    [
+      "historical",
+      "FBIngram_25"
+    ],
+    [
+      "historical",
+      "WKIngram_25"
+    ],
+    [
+      "external",
+      "ConceptNet100k_external"
+    ]
+  ],
+  "RRF": {
+    "k": 60,
+    "component_candidate_ranking": "unfiltered pessimistic ties; all entities; filtered evaluation only after fusion",
+    "pools": [
+      "B0",
+      "B1",
+      "B2",
+      "B0+D*",
+      "B2+D*"
+    ],
+    "seed_pool": "equal mean 1/(60+rank) over all three fixed training seeds",
+    "weights": "nonnegative simplex increments .25, all 70 weight vectors; three-source macro MRR only; tie lower nonzero count then lexicographic weights"
+  },
+  "bootstrap": {
+    "replicates": 5000,
+    "seed": 20261106,
+    "unit": "original fact, bind directions and average fixed seeds before resampling; stratified graph macro",
+    "endpoint": "P90 inclusive observation incoming degree; select directions then resample original facts with nonempty selection; bootstrap ratio sum selected directional deltas / selected direction count"
+  },
+  "endpoint_groups": [
+    "source_endpoint_high",
+    "answer_endpoint_high",
+    "neither_endpoint_high"
+  ],
+  "exposure": "11 historically exposed frozen targets; not a fresh blind evaluation",
+  "independent_source_confirmation": false,
+  "mechanism_controls": "legacy D1(.2,.25), D2(.4,.5); matched anchor + D-Sender(gamma=.25/.5) + D2-L5(.4,.5) included alongside family source winners",
+  "numerical": "native backend, native baseline path at alpha=0 and layer6 D2-L5; compare all baseline ranks to stage6/stage4, retain differences"
+}

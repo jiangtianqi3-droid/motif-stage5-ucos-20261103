@@ -1,0 +1,22 @@
+{
+  "seed": 20261125,
+  "official_source_commit": "984f7f5e890271a949c8f7b1105ea653f29eb765",
+  "transformers": "4.45.2",
+  "shared_torch": "2.1.0+cu118",
+  "llm": {"num_hidden_layers": 4, "hidden_size": 128, "intermediate_size": 256, "vocab_size": 512, "num_attention_heads": 4, "kv_head_options": [4, 2], "attention_dropout": 0.0},
+  "memory": {"embedding_dim": 64, "candidate_k": 50, "path_hidden_dim": 32, "K4": [40, 10], "K5_alpha_initialization": "zero"},
+  "prediction_decoder": {"official_class": "KGFM.models.EntityNBFNet", "layers": 2, "hidden_dim": 64, "aggregation": "native_orientation_sum_torch_backend", "mode": "eval_with_trainable_parameters"},
+  "variants": ["K1", "K1+", "K4", "K5"],
+  "steps": 10,
+  "optimizer": {"name": "SGD", "lr": 0.01, "momentum": 0.0, "weight_decay": 0.0},
+  "distillation_lambda": 0.5,
+  "supervision": "stop_grad_structure_argmax_pseudo_label; no gold test labels",
+  "source_cache_run": "phase0_real_20261125_05",
+  "source_query_count": 16,
+  "matrix": {"cpu": {"precision": ["fp32"], "checkpointing": ["off", "nonreentrant", "reentrant"]}, "cuda": {"precision": ["bf16", "fp16"], "checkpointing": ["nonreentrant", "reentrant"]}},
+  "nf4": "extra K5 ten-step numerical codebook simulation per MHA/GQA; FP32 storage, not bitsandbytes",
+  "train_frozen_motif": false,
+  "download_large_llm": false,
+  "external_llm_api_calls": 0,
+  "data_gate": "Data-Blocked"
+}

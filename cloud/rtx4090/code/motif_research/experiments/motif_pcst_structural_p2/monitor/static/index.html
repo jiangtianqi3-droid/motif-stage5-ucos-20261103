@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>MOTIF · 实验进度</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M8 9 27 7 25 27 8 9 7 27 27 7"/><circle cx="8" cy="9" r="4"/><circle cx="27" cy="7" r="4"/><circle cx="25" cy="27" r="4"/><circle cx="7" cy="27" r="4"/></svg><div><b>MOTIF</b><span>结构证据实验</span></div></div>
+    <div class="top-actions"><span class="local-label">本机后台任务</span><button class="button secondary" id="refresh">刷新</button></div>
+  </header>
+  <main class="shell">
+    <section class="intro"><div><div class="eyebrow">FIDELITY / PCST vs. DIRECT-PATH</div><h1>小样本实验进度</h1><p>四图各 50 条，完成 200 条后停止，生成带置信区间的趋势预测。</p></div><span class="status-pill" id="state-label" aria-live="polite">正在连接</span></section>
+    <div class="notice" id="notice" hidden role="status"></div>
+    <section class="card overall" aria-label="小样本实验进度">
+      <div class="overall-top"><div><span class="subtle">本轮样本进度</span><h2><span id="completed">—</span><span class="denominator"> / <span id="total">200</span> 条</span></h2></div><div class="percentage" id="percent">—<span>%</span></div></div>
+      <progress id="overall-progress" value="0" max="100" aria-label="样本查询完成比例"></progress>
+      <div class="progress-caption"><span id="current-stage">正在读取真实实验状态</span><span id="sample-time">—</span></div>
+      <div class="stages"><div id="stage-smoke"><span class="stage-icon">✓</span><div><b>协议与冒烟验证</b><small id="smoke-count">读取中</small></div></div><div id="stage-full"><span class="stage-icon">↻</span><div><b>四图均衡抽样</b><small id="full-count">等待状态</small></div></div><div id="stage-report"><span class="stage-icon">◷</span><div><b>总体趋势预估</b><small id="report-state">完成样本后自动生成</small></div></div></div>
+    </section>
+    <section class="metrics" aria-label="运行信息">
+      <div class="card metric"><span class="subtle">已运行</span><strong id="elapsed">—</strong><small>本轮小样本实验</small></div>
+      <div class="card metric"><span class="subtle">本图预计剩余</span><strong id="eta">估计中</strong><small>随实际速度动态更新</small></div>
+      <div class="card metric"><span class="subtle">设备显存</span><strong><span id="gpu">—</span><i> / 5.5 GB</i></strong><progress id="gpu-progress" value="0" max="5.5" aria-label="显存使用量"></progress><small>最近一次资源采样</small></div>
+      <div class="card metric"><span class="subtle">RSS 内存峰值</span><strong><span id="rss">—</span><i> / 4 GB</i></strong><progress id="rss-progress" value="0" max="4" aria-label="RSS 内存峰值"></progress><small>实验进程累计峰值</small></div>
+    </section>
+    <section class="section-head"><h2>四图评测</h2><span class="subtle" id="graph-summary">—</span></section>
+    <section class="graph-grid" id="graphs" aria-label="各数据集进度"></section>
+    <section class="card delivery" id="forecast" hidden><div><h2>小样本趋势预测</h2><p id="forecast-text"></p><div id="forecast-values"></div><p>下列差值为 Direct-Path − Grounded-PCST；区间跨零表示方向不确定，不能证明等效。预测不等于全量实测。</p></div></section>
+    <section class="card delivery"><div><h2 id="delivery-title">样本完成后自动预测并停止</h2><p id="delivery-description">保留各方法、机制消融及预算比较，按 2000 次配对 Bootstrap 估计方向与不确定性，不自动扩展全量。</p><div class="chips"><span>每图 50 条</span><span>32 条事实预算</span><span>0 LLM API 调用</span></div></div><div class="delivery-actions"><a class="button primary" id="report-link" href="/report" target="_blank" rel="noopener" hidden>查看报告</a><button class="button secondary" id="resume">启动 / 继续实验</button><span class="quiet" id="controller-note">后台控制器连接中</span></div></section>
+    <div class="artifact-links" id="artifacts" aria-label="原始结果下载"></div>
+    <details class="card logs" id="log-details"><summary>运行日志 <span>最近 100 行</span></summary><div class="log-header"><span id="log-name">—</span><button id="log-refresh" class="text-button">刷新日志</button></div><pre id="log-content">展开后读取日志</pre></details>
+    <footer><span id="run-id">运行标识读取中</span><span>本地读取 · 每 3 秒更新 · 支持原子检查点恢复</span></footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

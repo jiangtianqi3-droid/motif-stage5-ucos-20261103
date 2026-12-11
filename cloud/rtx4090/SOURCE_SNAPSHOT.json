@@ -1,0 +1,2048 @@
+{
+  "captured_date": "2026-12-11",
+  "source_root": "/root/krlm_4090_workspace",
+  "source_archive_sha256": "86727d94d3a79f787f8d2cc5b2662eb5d299cd44e5a853595edec36a2be4b20e",
+  "base_repository_commit": "c0324b432b3651a3bd2d81338836475c72ebbf8b",
+  "scope": "Code, configuration and existing documentation only. No data, model parameters or generated runtime artifacts.",
+  "source_files": [
+    {
+      "path": "code/motif_research/ARCHIVE.md",
+      "bytes": 1638,
+      "sha256": "1014b06f0dad7c91f0a4fc0757e5c478d0feb6be6ceb58d7ac0239c97c4d3987"
+    },
+    {
+      "path": "code/motif_research/LATEST_EXPERIMENTS.md",
+      "bytes": 3248,
+      "sha256": "63a269715644116e79787a00ab9819fcd89a857eb1f216a3ed10960fa688c40c"
+    },
+    {
+      "path": "code/motif_research/README.md",
+      "bytes": 2096,
+      "sha256": "c3d6d7b7debf9bbab9e8fb6e49856e72842a0cacd4541dd1570895a42d643b6c"
+    },
+    {
+      "path": "code/motif_research/common.py",
+      "bytes": 4955,
+      "sha256": "1ecdc8d8a72acc131d355866a1d51059c607b5f358a30d8150d2a4f5c84978f6"
+    },
+    {
+      "path": "code/motif_research/cosine.py",
+      "bytes": 2284,
+      "sha256": "7a20b64433505cb9bbad841039b21c121656c1cdeb17b0dacece64ac8ec5ea84"
+    },
+    {
+      "path": "code/motif_research/encode_names.py",
+      "bytes": 2935,
+      "sha256": "ed3cc387e97d4cb3cee43b1752af01c8b915a82aad79ae71735e36e462d1e354"
+    },
+    {
+      "path": "code/motif_research/evaluate.py",
+      "bytes": 2333,
+      "sha256": "96c69ff5054fc9c0766791a3dfb62cda160212bbf05812bc2ae4a2aacfb621b5"
+    },
+    {
+      "path": "code/motif_research/finalize.py",
+      "bytes": 9432,
+      "sha256": "13e41bf8f84c44ede816aa01bb4f3dd2200299542cbca09769f2679627b12b76"
+    },
+    {
+      "path": "code/motif_research/gated_model.py",
+      "bytes": 2859,
+      "sha256": "97b6c4c0498c51746bdfa9227a635aab1cde3474ab2ec0efd70ab92e6318c049"
+    },
+    {
+      "path": "code/motif_research/incident_api.py",
+      "bytes": 4334,
+      "sha256": "543a8332547533d276712d63ab9967c6fdb0e6ffcc28c587fa14802ae1116692"
+    },
+    {
+      "path": "code/motif_research/initialize.py",
+      "bytes": 4401,
+      "sha256": "f95d67c09b2d2f278bc6b59eea23edadc03f81081776610a812da93b322ab1ea"
+    },
+    {
+      "path": "code/motif_research/mixed.py",
+      "bytes": 1535,
+      "sha256": "8f97331b8e2262f6765bc5462581f160834783ce431113a5e985fda10039d122"
+    },
+    {
+      "path": "code/motif_research/model.py",
+      "bytes": 2635,
+      "sha256": "dbb44ed1366b90564054489c61eba037ade268327e64b0075c3c893e524f21ca"
+    },
+    {
+      "path": "code/motif_research/pipeline.py",
+      "bytes": 1575,
+      "sha256": "496bc7c1de7cd9bb74e7c50b0e81d90f91fbef0f4b978a511740f329e883f5f5"
+    },
+    {
+      "path": "code/motif_research/plans.py",
+      "bytes": 2286,
+      "sha256": "59055f4aa12e2ad55b990214700fe80771194fb5573915b0575ae647d476b91f"
+    },
+    {
+      "path": "code/motif_research/preflight.py",
+      "bytes": 984,
+      "sha256": "2ea067d4042a2be9e7c9266433abdf2a2beb71464aa0731cac3be8ce5bf8d2fc"
+    },
+    {
+      "path": "code/motif_research/protocol.json",
+      "bytes": 3482,
+      "sha256": "cced40c667561977c6b6cc76f5b3dc0efb6de82a077c7383961bd3062314ea99"
+    },
+    {
+      "path": "code/motif_research/report.md",
+      "bytes": 68405,
+      "sha256": "642bf188490c1f2c511482bb13780b4c28a6a694496532c43801de93f4d93c1d"
+    },
+    {
+      "path": "code/motif_research/run.sh",
+      "bytes": 688,
+      "sha256": "9d17e4d80ba7a11b74125c2a8cd45d738ca956618b0743b9f275216d4ba98f2b"
+    },
+    {
+      "path": "code/motif_research/setup.py",
+      "bytes": 209,
+      "sha256": "42e140c0abc57550faec23e412bef2aa5df6f96d55fc8a23dfb1f7779aea6307"
+    },
+    {
+      "path": "code/motif_research/stats_test.py",
+      "bytes": 1237,
+      "sha256": "ec23c7dffd00108b433a51b6a340658ec9b67064c9a054aef488b71006e86897"
+    },
+    {
+      "path": "code/motif_research/status.py",
+      "bytes": 1079,
+      "sha256": "c1e2538a57f74a12eeb9df27b5a080651feedb472bebb13b9e3872fe8a553ec3"
+    },
+    {
+      "path": "code/motif_research/summarize.py",
+      "bytes": 24992,
+      "sha256": "e6fa9f40095a6fa5ebe881f538c39f04b91f482f877e94bb8844d16ef82f7656"
+    },
+    {
+      "path": "code/motif_research/tests.py",
+      "bytes": 3171,
+      "sha256": "bcc6735db40281b5303f0a8a19ef6b9872fcbc7496d48b2c83807e18e47d4512"
+    },
+    {
+      "path": "code/motif_research/topology.py",
+      "bytes": 7535,
+      "sha256": "5a16b7cacfc45a53f7e9e071876ddc49a17e19acd787cae43732ae149bd24add"
+    },
+    {
+      "path": "code/motif_research/train.py",
+      "bytes": 6103,
+      "sha256": "5850ea21e64ef0cb10ad6f60f5aa64b0394c1f1676afc049e080c5a86d193626"
+    },
+    {
+      "path": "code/motif_research/verify.py",
+      "bytes": 6768,
+      "sha256": "615381dc65d714bc82a928f0d2f17038df981d8bf6a1cc555900cb87aca63449"
+    },
+    {
+      "path": "code/motif_research/weighted.py",
+      "bytes": 9453,
+      "sha256": "42e1884e46091eae00095b325b0f4d659d0d5ac858ae48e23a610f93a1a5761d"
+    },
+    {
+      "path": "code/motif_research/worker_b1.py",
+      "bytes": 685,
+      "sha256": "b2c932a91f03543bfc351891125cb57313518fb3e34c02e4cfc0d20cf6c57ce9"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_api_poc_v1/G_RETRIEVER_LICENSE.txt",
+      "bytes": 1067,
+      "sha256": "806fb2a4d971b736c52eba520d898c7d83a0d7cc5538b408da0cfd82ee3de128"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_api_poc_v1/README.md",
+      "bytes": 2793,
+      "sha256": "5b41d5901e923971d3886ae661fc7b46a2283b73af207588b539ff6c54583461"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_api_poc_v1/THIRD_PARTY_PROVENANCE.md",
+      "bytes": 2035,
+      "sha256": "0a87f0cf5a6f131eed43ed3201145dbff94e1877da70eea0d1ab1c51f228c39a"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_api_poc_v1/config/requirements.txt",
+      "bytes": 34,
+      "sha256": "00b87932e664f9562a63d6789e4bf00027b478ed0afb2ee701ca92c731774597"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_api_poc_v1/scripts/run.sh",
+      "bytes": 830,
+      "sha256": "b5a85b628213e977e9ce8088a7b819ad190fdcd7b9d280a89ab6611e4a4e3519"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_api_poc_v1/scripts/status.py",
+      "bytes": 203,
+      "sha256": "1c1e2ada3fbebd26cd7aa55c6bdb24f6d61dc00ec30eb5dacb1404c894250b94"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_api_poc_v1/src/evaluation.py",
+      "bytes": 3619,
+      "sha256": "44302ffcfac1a66f138a33ea7f2941110b6a726f34a5ceba34681d038e50883b"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_api_poc_v1/src/evidence_serializer.py",
+      "bytes": 1667,
+      "sha256": "c345d6e2481459975c4b65be2da1761e229e6a1363f5a69c9ccf067835dceab7"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_api_poc_v1/src/graph_loader.py",
+      "bytes": 1649,
+      "sha256": "5a7b28710cf8def9c8ee693f74f5cbc423914386ea64637159134b53d0fe56ce"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_api_poc_v1/src/io_utils.py",
+      "bytes": 1882,
+      "sha256": "b41970d8bfc12b44eccf4ecd08fe033cb8e09ce3885ca5e629c652925a23d0fb"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_api_poc_v1/src/local_retrieval.py",
+      "bytes": 9044,
+      "sha256": "36680091253d9ec1ee67bce11bf5342561ab86517f371516ffb05974da5d8960"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_api_poc_v1/src/pcst_adapter.py",
+      "bytes": 2958,
+      "sha256": "052dbea49b26cdee99352ee166ab800045eec7f4a992d8a3ca22218bb358cfa6"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_api_poc_v1/src/pipeline.py",
+      "bytes": 13749,
+      "sha256": "429ac391d0692a2138bd2dccf9964c7ea72b3bab692b7f6f0581d2cd3ce71c13"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_api_poc_v1/src/ranking_fusion.py",
+      "bytes": 1206,
+      "sha256": "f892276bc1be8cc6b02ab3fbf80c1995e13a4a67d44c18d0e761a39cae91ed88"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_api_poc_v1/src/recovery.py",
+      "bytes": 11799,
+      "sha256": "930be7ae01dc7c17889348aae920b86adbc99d7d90366d489b179068451f6a40"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_api_poc_v1/src/reporting.py",
+      "bytes": 9926,
+      "sha256": "f124ee85952d419b8c773ea211714c0fcbc5f458c1679923567668d6970f0a55"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_api_poc_v1/src/api/budget_guard.py",
+      "bytes": 2593,
+      "sha256": "952dc5ea0009b126047f9cfb29eae800241eda14f8b23a734fd51dc023717d38"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_api_poc_v1/src/api/cache.py",
+      "bytes": 418,
+      "sha256": "3dff4a3cf9b649ebcab70b61aa8e36ef8bce7c07ff20950be3d5b6252a935a5c"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_api_poc_v1/src/api/client.py",
+      "bytes": 5582,
+      "sha256": "74655b820c92fce821b70f0cf94fe9e2fdc59ccc5e4be1bdbcae357cbc404390"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_api_poc_v1/src/api/provider_adapter.py",
+      "bytes": 2842,
+      "sha256": "a0eb96ba3ebada5c61295eb513cb4620086bd975a668d1e00119e1fb74b2beea"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_api_poc_v1/src/api/response_validator.py",
+      "bytes": 537,
+      "sha256": "1d06c429297f6489aa3efd291a92867c86a2fe236acca09033853660a452cd5a"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_api_poc_v1/tests/test_core.py",
+      "bytes": 2172,
+      "sha256": "2dc075b280421811a5141c66b1efda75cd015339c35b10009bd353c315a4fd27"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_api_poc_v1/tests/test_pipeline.py",
+      "bytes": 6922,
+      "sha256": "e56143db754f329febb9f41e571c52d17bd3063353ee96426d28351282533e78"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_diagnostic_p2/README.md",
+      "bytes": 930,
+      "sha256": "14f406fc6375d45d9eb09c1252f403185bd41aecbf8ad8383714950e219d0f6a"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_diagnostic_p2/configs/experiment.yaml",
+      "bytes": 376,
+      "sha256": "ec9a4517df401bea774aa27a034ec5944568b71cfc3f979a423a0500b7307c07"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_diagnostic_p2/p2/assets.py",
+      "bytes": 5752,
+      "sha256": "f4ba1d2c08fa92bf41e9677f8dd9bf07c81f22a74f368ab6b427f57ec9aec821"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_diagnostic_p2/p2/audit.py",
+      "bytes": 16109,
+      "sha256": "2d94d07ee97fce87fefd56c0d00ecfede8bea88111ca325e9e8461d4a62cb669"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_diagnostic_p2/p2/features.py",
+      "bytes": 2752,
+      "sha256": "9e2d09fb659b84b91b4d23052ec8e1ccdb092a795a441784d5d4e136c54c278a"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_diagnostic_p2/p2/report.py",
+      "bytes": 11464,
+      "sha256": "ee889ef63c2a5a0ac0d9104ff335a322d14b5b1aea762fed8547ee7519b8e161"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_diagnostic_p2/p2/run.py",
+      "bytes": 6896,
+      "sha256": "196514dd0045939495692b16f25879777c02b903d4186b2c3bbbb159783ebc67"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_diagnostic_p2/p2/scoring.py",
+      "bytes": 14355,
+      "sha256": "46405957919f21df5477f4d43c1ffb829ef85bb9bf5027b6883e3485ba831e90"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_diagnostic_p2/p2/source.py",
+      "bytes": 10258,
+      "sha256": "d7db0e8d700ddc0bbc51ac12db994401048e5af9d7c7fe6673eb1f8f229198ea"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_diagnostic_p2/scripts/run.sh",
+      "bytes": 905,
+      "sha256": "46e0195c2fd86b6000be76e0ca624e0317142c015648bfb3f24d6d554911fbbc"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_diagnostic_p2/scripts/status.py",
+      "bytes": 177,
+      "sha256": "f5edc88b52405dc8d94b05197259c8e287e724e85428336400f604dc2164248c"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_diagnostic_p2/tests/test_p2.py",
+      "bytes": 5130,
+      "sha256": "a4cd7030aa41f19d468f613c0e161f5af2923604c73c5b1aea30b4f4d2319b8b"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/ARTIFACT_MANIFEST.json",
+      "bytes": 43664,
+      "sha256": "bf2a9c37e8282981a68ca0a6b1d75bc291726d25a8e726df14001bad69c8cb22"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/PHASE05_ARTIFACT_MANIFEST.json",
+      "bytes": 21856,
+      "sha256": "f0daf83221c104f3ed66fca0afc34e862a6d47269e9611cb7a711dc04f9875db"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/README.md",
+      "bytes": 4966,
+      "sha256": "443b07d09cc58f3f73893161a1ebf1c368e976ae8ce3ed735abd8bd0ffbc3c5d"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/README_PHASE05.md",
+      "bytes": 3821,
+      "sha256": "2982acbf1e1e6b5295eed65523efc0d2d17fca51f277e998695db8e1765f00cd"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/configs/phase0.json",
+      "bytes": 740,
+      "sha256": "73611d5c55309e71e40782e5817873d1df716761dd16092ae6e45de6af17c485"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/configs/phase05/tiny_closure.json",
+      "bytes": 1407,
+      "sha256": "e156fb8d61fefa38d0c35f16e2ec1a901982159674ddff36d9306b1d04581ca0"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/reports/cache_contract.md",
+      "bytes": 5234,
+      "sha256": "9de617c9e70ae07a988882f15ee20c181a5f805f101377832cd349a7792f781c"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/reports/dataset_exposure_audit.md",
+      "bytes": 4016,
+      "sha256": "bfaa514e0fed2305b55fd43d3ce6d4d01ccbe7ae748ec54de728a3de80e46f5f"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/reports/krlm_audit_report.md",
+      "bytes": 9618,
+      "sha256": "344c6e83925967479b1dc0c69375160def71c3be6fbabe516008f188aae4182e"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/reports/krlm_pt_and_vocab_audit.md",
+      "bytes": 5607,
+      "sha256": "b836fb15c7fafbce198e16080518e7d1897124a3161becfa5a659fdc801e93f8"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/reports/llama_path_memory_experiment_results.md",
+      "bytes": 9838,
+      "sha256": "34fdfc0681081ee6fcd69c66bc354edc2c6c69278d97b5a5976e2e5c733a1690"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/reports/phase05_adapter_and_closure_report.md",
+      "bytes": 9377,
+      "sha256": "026641b5e79768d6a799f91ad7a4f92f741b31ee059c14336e334b7c86e8035a"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/reports/phase06_pt_and_auth_unlock_report.md",
+      "bytes": 6012,
+      "sha256": "6510f124128b39e26172e816e01990035cad37d98a906f54a0def7318c96d9e8"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/reports/phase0_environment_report.md",
+      "bytes": 4212,
+      "sha256": "001567a2c6d18ee4149cfe192f3e4d700c53ac2725647b800a3933f373a8ab59"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/reports/phase0_summary.md",
+      "bytes": 5469,
+      "sha256": "defd7ffd25e399a5e044c6bd6d16042adaaf4d716fa63262966b7f1f78b7578f"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/reports/phase0_test_report.md",
+      "bytes": 3186,
+      "sha256": "aecc26771140dfeb8244cddad8ad12d83a36fd3487057848b69a8327ccd3427f"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/scripts/acquire_missing_raw.py",
+      "bytes": 2665,
+      "sha256": "54ad81568456432ab88b194b9049de9ed8ae6dd6b0638fba41dd9ef37ef69563"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/scripts/audit_exposure.py",
+      "bytes": 10742,
+      "sha256": "b7585b8306d20b1dbd6e29aa079756c33f286d8f5e20157d598b541af9e095e8"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/scripts/audit_phase05_assets.py",
+      "bytes": 4118,
+      "sha256": "2455d5efc9ce1639bed6493d47d5b92f7c6951c4a09c70f8501a5198fdae6ab5"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/scripts/audit_phase05_gradient_details.py",
+      "bytes": 1873,
+      "sha256": "054fdd502ad3200ef6414e2a874ebf08afc10162fa173b1d5bf2fd4ad1b95f22"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/scripts/check_phase05_vocab.py",
+      "bytes": 3277,
+      "sha256": "77db9b4ac1bff92e67c19410d2705977351e768c2f0cbd8fb4bce4ff88c6e146"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/scripts/diagnose_real_cache.py",
+      "bytes": 5062,
+      "sha256": "a533530e1b873a056daab74c2d6e9e5fe923114181eebc63c8fb52cf68a07c34"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/scripts/export_llama_development.py",
+      "bytes": 4678,
+      "sha256": "f27e27355fcdf0b9b8f44e0d6c204c87df79d7df60eb47d85fae4041db66ddad"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/scripts/export_real_sample.py",
+      "bytes": 14716,
+      "sha256": "6e125a2c564a4d399592d2d0cbfe8edecee3a40175fcf56666d88e5d2e3dc29d"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/scripts/export_stage2a_cache.py",
+      "bytes": 20122,
+      "sha256": "c336f83ffaa8fcabbcc85b3462f6f8b604eed3d6123c419e42559d2e5545c074"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/scripts/finalize_phase05.py",
+      "bytes": 15311,
+      "sha256": "8752b6b187eb80678323814221e626194df509581144d659eec37c6bffb1d084"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/scripts/finalize_reports.py",
+      "bytes": 18760,
+      "sha256": "321a7c75526ec8496532ce4c5b14204533065e12e1e006d32838ab0103fc6028"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/scripts/phase06_asset_audit.py",
+      "bytes": 7760,
+      "sha256": "c9e49dab1156d677ec11d2ee9d1bcdb09899dc3715f16f8a48380e4b79f2b0d4"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/scripts/phase06_hf_metadata.py",
+      "bytes": 5749,
+      "sha256": "52d4db6244bdd94bd856779e0751593dc9e026fd718f3596164f5129c2433381"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/scripts/phase06_qwen_meta.py",
+      "bytes": 4049,
+      "sha256": "780142bf6a9ad0587de1fab944a431bd9eb442ee62227d7c7274f957d9672b27"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/scripts/prepare_llama_local_pilot.py",
+      "bytes": 4744,
+      "sha256": "0ae39ed2c7cc3efd5cadaa1965efb657c4903a5cb22cb7d9a764be222a46135f"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/scripts/run_frozen_export.sh",
+      "bytes": 1507,
+      "sha256": "bbbf61336a76806157b109a81cc64a0f3cf05d7dffe7bb036ff4333518e8eeee"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/scripts/run_llama_development.py",
+      "bytes": 15410,
+      "sha256": "1e69468fed7daaf064750b4ce051c1ee960bcde44d7c96dfa9d16860daa5e409"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/scripts/run_llama_development_export.sh",
+      "bytes": 1666,
+      "sha256": "1caab7ce816d7c33b9d9a522fe41a595b8ef084ee9434c4c13b3ffec31782381"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/scripts/run_llama_local_pilot.py",
+      "bytes": 18590,
+      "sha256": "b91aefc2d643763176faaf8847747722cf8d389f05adcb2bb21ded1f8a0a69dd"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/scripts/run_mock_tests.py",
+      "bytes": 2583,
+      "sha256": "c56db225a7b53c6ea0e7f39f1d195aed7e0a256e031eb71381f42e5478fc8e0f"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/scripts/run_phase05.sh",
+      "bytes": 532,
+      "sha256": "1124771608c564acf1545790d865c5b734d664a180037bb6ef70aedbc1d6a34f"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/scripts/run_phase05_closure.py",
+      "bytes": 10051,
+      "sha256": "62863e5ef7f128a0dd87a3529a6286bf426dc7486863b9b1fecbf87d7c05b2d4"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/scripts/run_phase06_qwen.py",
+      "bytes": 8790,
+      "sha256": "1ef526df83d944c837faa3abfb032296575da98cb690cb2ce8555a8d0d376b7c"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/scripts/seal_delivery.py",
+      "bytes": 3322,
+      "sha256": "3606220a319082d7555440e9f1fb4dee93eac4df81c51470c06a0b07fca74704"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/scripts/train_krlm_real_label.py",
+      "bytes": 9470,
+      "sha256": "23bff3779408e59c51f30b0220d1e1c40c224b61cdd903f5bc31625260990ddb"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/scripts/verify_phase05_protection.py",
+      "bytes": 1721,
+      "sha256": "2aedfbea70c4aa19f57829510e34a8310de445ff363fb5323462ed8a2e301656"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/scripts/watch_llama_local_pilot.py",
+      "bytes": 2229,
+      "sha256": "536c95b25e818425cc149d91f021996f4c3844b7366166d522d6a35ac14e1e2b"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/src/__init__.py",
+      "bytes": 78,
+      "sha256": "96399c99af344541ddeb0dc08d944eb67b8a7ca2a08bc0617017c6f69bb9de29"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/src/cache_exporter.py",
+      "bytes": 2839,
+      "sha256": "066d36b9be20555307b83397f59a4ea9c45360ba0f277b9a4cfab07140526042"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/src/cache_inputs.py",
+      "bytes": 3076,
+      "sha256": "3a174e0d2193a7b64e71b0a41c29634db88d7d7b4ccc08f1212f844a1abc04c0"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/src/cache_validator.py",
+      "bytes": 12228,
+      "sha256": "68934d85a497b06868abb3a57c62da58aff5c2061df8448ef30191650b55c76c"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/src/distillation_loss.py",
+      "bytes": 2536,
+      "sha256": "a73a5e7b7725978c24776e93ecdb396bef5d20c9728ece11d0879852746c2632"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/src/grounded_pcst_v2_standalone.py",
+      "bytes": 5766,
+      "sha256": "63a4050be152365449baa45beb0d0e983c2a0c71ff5d40348cadd4be0ca8926b"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/src/hybrid_memory.py",
+      "bytes": 2897,
+      "sha256": "e9ec640e7d4aea79cabaf3db7a3d39d155f462cb2b9c9223c11f47800d0cd097"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/src/krlm_adapter.py",
+      "bytes": 3821,
+      "sha256": "4cf1afc1e8d903f0728c17b49ed4768ed4a504f3ad34149831dcfff67f554a33"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/src/krlm_official_adapter.py",
+      "bytes": 10402,
+      "sha256": "5d20848ac54d7a02aefe79a524b6c2ffdad54714086ee6734f26f76134a5843f"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/src/krlm_official_loader.py",
+      "bytes": 4401,
+      "sha256": "ee775950b09f25a0d96b7c7bcf272ab42b48caa1b730c830ef2a291922c4eb23"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/src/margin_fusion.py",
+      "bytes": 1189,
+      "sha256": "dc965c498e9b3946c8032ecbfa8c6df60f27e36d88ccd6663d949f3d38774a08"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/src/path_tree_encoder.py",
+      "bytes": 5217,
+      "sha256": "522c404aa1f8d708417e224b8513f55f1e1bd6a08bdebd0fff37914626cde6ef"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/src/phase05_tiny_model.py",
+      "bytes": 11581,
+      "sha256": "547ab5deb2512cb2a7dd3c07812c8472e1986bf129837be3b9a7faa4a500ddf2"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/src/qwen_memory.py",
+      "bytes": 7585,
+      "sha256": "153dc0135a0b94296de6f3e94cc28389b489918d883fd1e5db68e37048cc7054"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/src/text_vocab.py",
+      "bytes": 3690,
+      "sha256": "32a7046c27f0a427851ea91783034fc3b88404519611617180f5435ddf69f987"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/src/triton_compat.py",
+      "bytes": 2613,
+      "sha256": "e313b5a7c7c677e884ac3e1232b7406ee522c1cf44eecd123710d04092c33e4d"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/tests/conftest.py",
+      "bytes": 3586,
+      "sha256": "b1c47bb1a43baee3e4950cc1e4de26011bda315f5afaa513220f8ad1b1ebccd6"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/tests/phase05_helpers.py",
+      "bytes": 1162,
+      "sha256": "2cd39c7d4730386998d58297991aefa9ca0da39d07a4607d54bebb4abd83e38d"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/tests/test_cache_contract.py",
+      "bytes": 2887,
+      "sha256": "fe0f7460c520e4a0dd0efeaf279a2546e976a66347bd923cf4fc78f71855d9f1"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/tests/test_candidate_slots.py",
+      "bytes": 3649,
+      "sha256": "4679121026525dbf04e0fd86bfe680448796f60bcdfde0288eb2fcc32889e369"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/tests/test_checkpointing_and_gqa.py",
+      "bytes": 2821,
+      "sha256": "6231fcb787a1771343eb81a78ab48696e5f0ec6b6a6a7aca1187726352ddd4c8"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/tests/test_data_leakage.py",
+      "bytes": 2326,
+      "sha256": "9f350de29e848367d08e1d6c597f39303e7fb1796638561b26532a575d73158a"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/tests/test_memory_gradients.py",
+      "bytes": 2929,
+      "sha256": "e2a6a873c409531961a6d486d56150e3d1ce2a0aeada52926d765505ceb2f56a"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/tests/test_official_loader_isolation.py",
+      "bytes": 3780,
+      "sha256": "e988619045f76b9ece79278008b55992b85ecb3fa59ac659a6a9b31f41d8ca94"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/tests/test_official_padding_mask.py",
+      "bytes": 2317,
+      "sha256": "7786ce34d3ac331897088e67502277cb07b0419383c139ead86a52eccec3d146"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/tests/test_path_encoder.py",
+      "bytes": 1858,
+      "sha256": "a09eb62324862a659276e68db78286cf0c9265d0cc9942fa1f959b9a51818156"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/tests/test_step0_equivalence.py",
+      "bytes": 1376,
+      "sha256": "3a0978a2996730eb81ce5839fff68671907e762b06e38d6d882f34aebfe13335"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/tests/test_tiny_distillation_closure.py",
+      "bytes": 1422,
+      "sha256": "35404aeca13363395b2dba013a0b1851f0bd57cabd166b74d20b78efd66e8024"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_krlm_s3/tests/test_zero_evidence_mask.py",
+      "bytes": 989,
+      "sha256": "72ae223ede6b13594a8694c1f6e99aa3b635d687946cfa020ab33af1e83f03e2"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p1/README.md",
+      "bytes": 1000,
+      "sha256": "5a4e42729eea4e0f5d9ebb046fb48fdcb3051d5101ae867b5f633a8905b06a61"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p1/config/p1.yaml",
+      "bytes": 796,
+      "sha256": "8bd4db789ba2cb446927580f52bb428a69a6dbf766c930bc916fe8e308ed5dd4"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p1/p1/assets.py",
+      "bytes": 13250,
+      "sha256": "bd1bec1fcfac5b035af791c65f0e9188c385d56aaf160b8a7e274083d0059999"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p1/p1/config.py",
+      "bytes": 728,
+      "sha256": "745a3f2cf8c72caff4175a09d69864359342a0b6792fb4f44a0787d09c0e84a6"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p1/p1/memory.py",
+      "bytes": 1940,
+      "sha256": "08d2047378ada19c0a562b1bac92da4b587815f8618f20c9bf766c52b1d261a6"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p1/p1/paths.py",
+      "bytes": 4871,
+      "sha256": "4bbb6bbdc700606db0327b885951e362929d48393fa25f437b887c2ce4380ac8"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p1/p1/report.py",
+      "bytes": 11148,
+      "sha256": "9a897749501f58b9fb1979c3e1b462911c0a7474d141db39ecaacedee978bc11"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p1/p1/retrieval.py",
+      "bytes": 9709,
+      "sha256": "1d9a3611f6cb9f0e13d8b4650e07ce15a13ccf6d51ea2a24becc2245d2e61080"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p1/p1/run.py",
+      "bytes": 15103,
+      "sha256": "e74acca18c1fda7bf1f7a6f51a790d6e073c29b1d5c267622f412ff89d298aae"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p1/p1/scoring.py",
+      "bytes": 2438,
+      "sha256": "954a52166e64958b13315f66dc227b93e071c955bf66f4af85f68f69a442b755"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p1/p1/source.py",
+      "bytes": 3551,
+      "sha256": "26c626167e3485a5e06cd078a6c70343749485a88c2a53439dba63884c7f17b4"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p1/scripts/run.sh",
+      "bytes": 871,
+      "sha256": "9b6a1a3a6c681feec14e7c9a51a907856e7bbce476c8802c6133dd5ca8be1cf1"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p1/scripts/status.py",
+      "bytes": 182,
+      "sha256": "43691667ba90c4097be6a33666ce29bf3ca3699d8ac3c3108a9c63674342f735"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p1/tests/test_p1.py",
+      "bytes": 8169,
+      "sha256": "7a5af8ed8f566bd2c32a54fab5f2d5f626820fecd26c1fa8b6b4c2721aeed9f1"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p2/README.md",
+      "bytes": 4770,
+      "sha256": "9d48b190cc811d36b142f2c6dd0989b06ce44754bb30abd0fa05cbee17a6bca4"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p2/expected_p1_baselines.json",
+      "bytes": 468,
+      "sha256": "1ea57cf451761ef4919aaf5f7dadc19fdbde4865ee35f07323bdc019768fc26c"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p2/report_p2_fidelity_and_pcst_decision.md",
+      "bytes": 38311,
+      "sha256": "365b56e09ca3d4d625e2299cb4e84f3c708136a3ac5949d1c7b6677f387f86db"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p2/task_request.txt",
+      "bytes": 18273,
+      "sha256": "e69c3cbcecf1503d7a0eeab83ad8e46c6072d785cf72239e954ed928e4a8ea0f"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p2/configs/fixed.json",
+      "bytes": 1065,
+      "sha256": "06c00c3fc9319090bb7f007c01ce2a06bfa85afef8aa01ed138ca2d15019ce4f"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p2/configs/grounded_pcst_v2.json",
+      "bytes": 755,
+      "sha256": "21fd254ecdec456beebaf7cc8177d19ed8c44e1b5ae52d2da11b03cebd5060b5"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p2/configs/pilot.json",
+      "bytes": 332,
+      "sha256": "8c0a091c42b01a97b96d21eeb2ab084363dd597032f4e03b252dc52dd9963d67"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p2/diagnostics/batch_numerics.md",
+      "bytes": 1160,
+      "sha256": "4c721fe94c9742e9d27c6c40ebaeeb56e0416709082d8b916a43e4a80df18ce6"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p2/diagnostics/diagnose_batch.py",
+      "bytes": 1793,
+      "sha256": "ffa9a9b1ff03a5530a3293971936293481b0b59abea30de0a9cb18d432145023"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p2/diagnostics/diagnose_replay.py",
+      "bytes": 2736,
+      "sha256": "8e7d4cd7c82839249b8c3a8f44ae730ec69dee80b380f688a1aaa5d3b2c6004b"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p2/diagnostics/replay_precision.md",
+      "bytes": 1470,
+      "sha256": "f40b5ca6a0fc193f2921ad7f369426e58c89b38fcad8533e7b5fbf51abbe1b5f"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p2/monitor/README.md",
+      "bytes": 2658,
+      "sha256": "a3f09d855a7ba6c77ccfaf2a002c3cb23c673d4bdf073d6be29d690b121b64e1"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p2/monitor/launch.py",
+      "bytes": 3028,
+      "sha256": "d1ccb7a33059a0be021b5556c695fc161e4647d9e964a9536fc20b8249915e1a"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p2/monitor/service.py",
+      "bytes": 19914,
+      "sha256": "540c6c8ab0a3f1face819da6f44941fdd5605ea5ccac68558725a34ca2dfabb9"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p2/monitor/test_service.py",
+      "bytes": 4384,
+      "sha256": "c00ba44db004dcd9d78c9e2c9aa43b4a0ef26ae904ab3401a17d82a0ce12078c"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p2/monitor/static/app.js",
+      "bytes": 7863,
+      "sha256": "225096b9b623939c80620b519ad7c463bcb4053368e4ee0b8f4e5501d59b4057"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p2/monitor/static/index.html",
+      "bytes": 4916,
+      "sha256": "eb651ba445dda11164f3b849ef87cb094faf458c39054c5e59e18a8000ae6baf"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p2/p2f/__init__.py",
+      "bytes": 86,
+      "sha256": "9ca5b5e25f647cebbc130d10f9fb812db6d22dab392efb7ad164e4ccf4e5991e"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p2/p2f/audit.py",
+      "bytes": 4675,
+      "sha256": "fa0d143ac97ad2777f76f55dd1117e090801e602405abc18671667430b974ce9"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p2/p2f/common.py",
+      "bytes": 2592,
+      "sha256": "31cbeeb057c7380cc96dc7c446bbc793c79fc4d0e44e8ce3eee148d0821426ec"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p2/p2f/evaluate.py",
+      "bytes": 8415,
+      "sha256": "93250672937e141ff0362db591db6790b6e25d727d32a3ab65c56cc6704ccd52"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p2/p2f/forecast.py",
+      "bytes": 4802,
+      "sha256": "bb2404f7089475e463e81d015fd6b4113787e6ee2ce0c302c50efbf7914b2035"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p2/p2f/grounded_v2.py",
+      "bytes": 6278,
+      "sha256": "23207fcee934d7d10772f9329f19fa8e00c54eb07aa6c2c4dc813fa89b712e40"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p2/p2f/grounded_v2_report.py",
+      "bytes": 7165,
+      "sha256": "9d0a847bfd7c142d267293cd9dc56a11588d4f62628326a13ec244ee74fb8e81"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p2/p2f/grounded_v2_run.py",
+      "bytes": 18244,
+      "sha256": "63503debaeec997a34b2f33f78846dd743af92a8e3b5d67e84c4b76c64826c34"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p2/p2f/grounding.py",
+      "bytes": 7691,
+      "sha256": "8771e1b9f507918eb7676e8fd311007ef3ef723abee66394fcd3766683cfea2b"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p2/p2f/report.py",
+      "bytes": 15877,
+      "sha256": "39cfb08c012e6297614c7dcb25bddbc05498d56ae97a31849ba818d887c1cecc"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p2/p2f/retrieval.py",
+      "bytes": 9676,
+      "sha256": "68234d69e7b5f84833bd1ae3e9731e1ea506ce0ed6838a092fb27c3ba255d9fc"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p2/p2f/reuse.py",
+      "bytes": 3405,
+      "sha256": "35622239a4cf3970bbe7a09a7eb32eceafc7ece725908e27ee54a2a257f87d53"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p2/p2f/run.py",
+      "bytes": 12326,
+      "sha256": "272b8f5dada1198af41c443299c6f787ae66527a45d3f2ec2bc3b06b9ee79133"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p2/scripts/run.sh",
+      "bytes": 1181,
+      "sha256": "c3b2cad1f42d6a21921a3e5666ee8c43cc15561003649427e554ed86ffd83d3f"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p2/scripts/run_all.py",
+      "bytes": 1501,
+      "sha256": "919ffc07b7789083473df7b9de436f18d1468c65a69ca932b644dc3c558e9796"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p2/scripts/run_grounded_pcst_v2.sh",
+      "bytes": 1207,
+      "sha256": "fe47eadc277f1ef26957c138dbbe5ea22cb1cda4863671132adb24fa21865fb7"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p2/tests/test_pilot.py",
+      "bytes": 2706,
+      "sha256": "874ec842d0281b52b59a78ef26160773dc695ab08338de02b099429396062594"
+    },
+    {
+      "path": "code/motif_research/experiments/motif_pcst_structural_p2/tests/test_protocol.py",
+      "bytes": 3641,
+      "sha256": "d6bd9a355f018f3c0b73ee2b8c1ff39a4ccc0e8d42573c08a99d5525c6737fbc"
+    },
+    {
+      "path": "code/motif_research/experiments/p2a_evidence_audit_v21/README.md",
+      "bytes": 2340,
+      "sha256": "0b725f5a7fccbdc2bb031ef9510a421368e42374507aeaa6722e3e573b29259a"
+    },
+    {
+      "path": "code/motif_research/experiments/p2a_evidence_audit_v21/asset_audit.md",
+      "bytes": 4373,
+      "sha256": "7af390c3053212d80a66adff2350d3a0b38c0b1edb045efd9ecfe0b3675b8393"
+    },
+    {
+      "path": "code/motif_research/experiments/p2a_evidence_audit_v21/repair_notes.md",
+      "bytes": 2308,
+      "sha256": "36db642237eaeee45a830c92648e805e81ba174ad4266b7f14fa4392a9747e41"
+    },
+    {
+      "path": "code/motif_research/experiments/p2a_evidence_audit_v21/configs/audit_config.yaml",
+      "bytes": 643,
+      "sha256": "cbfc64a60ea4814da65ff4f0995050387adb2a7c8ded99301e6fe3208800217c"
+    },
+    {
+      "path": "code/motif_research/experiments/p2a_evidence_audit_v21/configs/requirements-plot.txt",
+      "bytes": 199,
+      "sha256": "05488b5ed30918a1325168912bd8ebceb9cf77e41d686e4268a290549930beaf"
+    },
+    {
+      "path": "code/motif_research/experiments/p2a_evidence_audit_v21/scripts/diagnose_baseline.py",
+      "bytes": 1524,
+      "sha256": "2c5cf6eea6833e36eeeb0d38fe4a2f4bce25d88fe14b6208c4eab2c3ef8c848b"
+    },
+    {
+      "path": "code/motif_research/experiments/p2a_evidence_audit_v21/scripts/diagnose_relations.py",
+      "bytes": 2119,
+      "sha256": "d92d398d9eb689dfd69ca9424ef4fab188709cc9ccd5ce0ad07f1e46a4c9a4f0"
+    },
+    {
+      "path": "code/motif_research/experiments/p2a_evidence_audit_v21/scripts/generate_report.py",
+      "bytes": 1853,
+      "sha256": "d77ce0d57b14befa9027f1e010186783cbf2f0d186be73efecea5386c88b4563"
+    },
+    {
+      "path": "code/motif_research/experiments/p2a_evidence_audit_v21/scripts/publish_results.py",
+      "bytes": 9019,
+      "sha256": "e2410b44e4a7e00ca0be3ee251bea5be8da557eadf933f590ee742d575f10380"
+    },
+    {
+      "path": "code/motif_research/experiments/p2a_evidence_audit_v21/scripts/run.sh",
+      "bytes": 958,
+      "sha256": "d64a0ed64ef45f8298afb94cd3d3ad3b9d107709385590fe6790d1ad43f34e29"
+    },
+    {
+      "path": "code/motif_research/experiments/p2a_evidence_audit_v21/scripts/run_all.py",
+      "bytes": 538,
+      "sha256": "83cd743fc8a323bffdb6f2621da5a09afdbf4e1ee93f8e79dcdd5a543704e1e2"
+    },
+    {
+      "path": "code/motif_research/experiments/p2a_evidence_audit_v21/scripts/status.py",
+      "bytes": 177,
+      "sha256": "4321138302c060928a420ccd7e954fe190c04a445357019c94b41ca10e60dc9c"
+    },
+    {
+      "path": "code/motif_research/experiments/p2a_evidence_audit_v21/scripts/verify_baseline_repair.py",
+      "bytes": 2119,
+      "sha256": "31bee2da602b62d7d40471a69b8655c27182acf1fc922ae9b1ba5d9a1fa39241"
+    },
+    {
+      "path": "code/motif_research/experiments/p2a_evidence_audit_v21/tests/test_v21.py",
+      "bytes": 7052,
+      "sha256": "32262c267bfa12f0fee794f7ad02e5959ead03beda47b67815795cec70d51ce1"
+    },
+    {
+      "path": "code/motif_research/experiments/p2a_evidence_audit_v21/v21/audit.py",
+      "bytes": 11799,
+      "sha256": "f0b4f2bcfbb26f9f697f2ab78bbb56c3f16b5b0f0f8d9d0752ebffb2060b88c7"
+    },
+    {
+      "path": "code/motif_research/experiments/p2a_evidence_audit_v21/v21/backbone.py",
+      "bytes": 8367,
+      "sha256": "7ed903d57c632e7082fca2286d6d2d415f15191451a3c0dbd5b715bbd1f82002"
+    },
+    {
+      "path": "code/motif_research/experiments/p2a_evidence_audit_v21/v21/common.py",
+      "bytes": 881,
+      "sha256": "2a0ab8c46ffffeea89c435fb7745d84ba9764fc797dfa0daac6abaa637aed944"
+    },
+    {
+      "path": "code/motif_research/experiments/p2a_evidence_audit_v21/v21/evaluate.py",
+      "bytes": 9876,
+      "sha256": "7e569f595ccb3758d677435a0f6cb52c1daca69f846bbdc3fec1c0786cc7849f"
+    },
+    {
+      "path": "code/motif_research/experiments/p2a_evidence_audit_v21/v21/graph.py",
+      "bytes": 4932,
+      "sha256": "ba3b0a0df944927a6d5cf67cecf52b65b8a18f2a7c31674ce7857dc7a2522b47"
+    },
+    {
+      "path": "code/motif_research/experiments/p2a_evidence_audit_v21/v21/preflight.py",
+      "bytes": 3830,
+      "sha256": "e0dff8fb3a8a1016fda39d6c2a03ce30b4a771ed217847725f71d2d97c7b5850"
+    },
+    {
+      "path": "code/motif_research/experiments/p2a_evidence_audit_v21/v21/run.py",
+      "bytes": 8281,
+      "sha256": "e43bb2266fcc39ad9e5e8b09b37ceec88f43d44ceee9a23b447ebc4ba1cfd425"
+    },
+    {
+      "path": "code/motif_research/experiments/p2a_evidence_audit_v21/v21/statistics.py",
+      "bytes": 27043,
+      "sha256": "8321680d635e06fe1b7f4c2a89aa095f0b8151771057c30f0de9353f1b2ff6cd"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/README.md",
+      "bytes": 8555,
+      "sha256": "529d0945af71fa7c2c7d6515879b257e1b5d8cf986926a5c20ffb54640ef3c1a"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/ROUTE_A_LATEST.md",
+      "bytes": 2177,
+      "sha256": "d336bd1fca0bb4921a74727b282fd316e6e8592b98204d9fd718596697a4f1dc"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/report.md",
+      "bytes": 39915,
+      "sha256": "de3467bc6c0d5c19df2395b5eeb004db4f8506f93216b5b15e15c93123c5c9de"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/run.sh",
+      "bytes": 820,
+      "sha256": "19e5145f8ec444c9e6046a0c5df0c5f0ba70895b0402c87dd0393d3fe9918488"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/config/default.yaml",
+      "bytes": 602,
+      "sha256": "da226cb82ac8cdd9aff5162f41e71470c1fd4813f4440e0ef6dc12fe809be7e8"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/config/requirements-phase.txt",
+      "bytes": 216,
+      "sha256": "678ee33e91a5f18e87c2c118faccaa5287d5e66f5bb831b564b4287a80129bc5"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/progress_window/README.md",
+      "bytes": 1071,
+      "sha256": "290515a2652cac35c4c0ed18f0274a59ee910429d12d412fadf099252b804dac"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v2/ARCHIVE.md",
+      "bytes": 2352,
+      "sha256": "d47081534c7f353c1eb286a2f03f8e0dbd59e4c6659056233c0742e4e2ebcae3"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v2/README.md",
+      "bytes": 2412,
+      "sha256": "3ecebc865d619133aeb0b17050b3c6971ce0fa250e0c917152f31b4f6c9be699"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v2/report_route_a_rerank.md",
+      "bytes": 36057,
+      "sha256": "3cb50f482ec21cc0cfd79eee1a033a429b26776f6fd119e0c41c488c864c6308"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v2/run.sh",
+      "bytes": 1064,
+      "sha256": "2542560d7f79e9088bbe645febb4ddf5ca96bfa3688f99e5287c377f13199527"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v2/scripts/launch_background.sh",
+      "bytes": 609,
+      "sha256": "8fbbb87f37f3b0b6a645b81440470201f4a9803a6d355629f3c22bc637a7e0f7"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v2/scripts/run_route_a_rerank.py",
+      "bytes": 3509,
+      "sha256": "1f2eebe1d30dea295d9aa885c64d0a23695ad03e3f82a31871178d73bee8fb97"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v2/src/__init__.py",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v2/src/edge_weighter.py",
+      "bytes": 1745,
+      "sha256": "3b5d29f2843990d63d5bc2f782ec3b3ae8343b1cd58c2849825eb01ae344ffc4"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v2/src/inference.py",
+      "bytes": 4833,
+      "sha256": "8c4ae19a4b93a2a96a6bd9d2803a0206e2833c612b1625ad6474fc7d0fe60f9c"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v2/src/llm_reranker.py",
+      "bytes": 4440,
+      "sha256": "c56ac8835f6225a0fe50ea063bcd2e3cde3ea252efd14e5567e8184b15813cd1"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v2/src/offline.py",
+      "bytes": 5176,
+      "sha256": "b61c165bda73c760ceba23c16f4af514942c8f1813af65ce84a4d3a5f655fd59"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v2/src/pipeline.py",
+      "bytes": 16501,
+      "sha256": "ffc55c7136db867b888d236b861f8d299a74174c51cee618e7d3a8791e3868bc"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v2/src/report.py",
+      "bytes": 10044,
+      "sha256": "1cadc7572b80528903387f6de6a63d0a133b1e9c76a97d0edc367eaf3224344d"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v2/src/smoke.py",
+      "bytes": 981,
+      "sha256": "7648d17d81ce58f19479014531a09dd6b5c8a0449fad4972b4427cdc8314ce4a"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v2/src/structural_reranker.py",
+      "bytes": 4257,
+      "sha256": "314e492cdcba38b6d82d7108b28e176bfc2480578248f363753b12ea57860b43"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v2/src/util.py",
+      "bytes": 4806,
+      "sha256": "b745ff7cf73aa6ae3f3fadb9f6f3f2088a2baaee13da8684d5b29c79bf10d8fd"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v2/src/verbalizer.py",
+      "bytes": 4877,
+      "sha256": "106d2d56c4f71ad975f4d1b927a78cec8e8608f319ded05ec7e0a785c10d66c8"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v2/tests/audit_completed_smoke.py",
+      "bytes": 2751,
+      "sha256": "b40a2d4de16524276cd6146115154778ea2a110771489d89e8abf75bceb3e576"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v2/tests/recheck_llm_contract.py",
+      "bytes": 1980,
+      "sha256": "17ab77f6d184ec15d0c8aa3f5edb2854128634ba6a92b5a0bfb4c3610d7ce6be"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v2/tests/test_route_a.py",
+      "bytes": 4286,
+      "sha256": "d92670cf423265744e0bba9d85f4e742076e8138a3551fd2cf00c85471600369"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v3/README.md",
+      "bytes": 5736,
+      "sha256": "cf1f191dfeec42feb442043308029bac277a8dca1990bcce1539f7713da74919"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v3/run_all.sh",
+      "bytes": 658,
+      "sha256": "e1b0fa2d70dbd2e092d206fc6c06be0df345616760baaeacb1cedb95a3710c76"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v3/run_training.sh",
+      "bytes": 802,
+      "sha256": "d1e787e3ed53c810626e3b93c3e49dede044c819f30f1735e4a209d773372307"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v3/verify_run.py",
+      "bytes": 9890,
+      "sha256": "e20744f8d2a20a3715548d32329f19fc98822d4748c9b9aae9e1b3038cf65eef"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v3/workflow.py",
+      "bytes": 4372,
+      "sha256": "853ea011080e8c9691f458115cff31fb2853e6171d22619aca5a7ebda8b018f1"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v3/code/run.sh",
+      "bytes": 911,
+      "sha256": "27c65dea3141816ba88e90379dbdd9313597464bfda1c03157fdaff2dfae5cce"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v3/code/scripts/check_cached_pipeline.py",
+      "bytes": 1100,
+      "sha256": "861dbb5fc746ee66f8c3acdc3cdf91cde29573e6c3cd6c0524d0e33597df7969"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v3/code/scripts/run_repair.py",
+      "bytes": 4442,
+      "sha256": "aa065d5f4f8802c955a4dc7b1de6ad90d221a7031c91ac08387e981b976a19e9"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v3/code/src/__init__.py",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v3/code/src/edge_weighter.py",
+      "bytes": 1745,
+      "sha256": "3b5d29f2843990d63d5bc2f782ec3b3ae8343b1cd58c2849825eb01ae344ffc4"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v3/code/src/inference.py",
+      "bytes": 4906,
+      "sha256": "bc98325624b12413c449c21a3176ee290cb8da1f57c7a6df2f4c3e71e3e79af2"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v3/code/src/llm_reranker.py",
+      "bytes": 4673,
+      "sha256": "74d87e2aa85113b7c5046cadd860f2aa1ccb5dbb25ef41006135694321a86cb7"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v3/code/src/offline.py",
+      "bytes": 6001,
+      "sha256": "5eff9b5e4f5a52d86d1b1de25ec3893d62190865c381e63d447d62de0901114a"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v3/code/src/pipeline.py",
+      "bytes": 22576,
+      "sha256": "ab2d1fecd5a764f197e03b6a68df05da50d65c0de77948ced581081a89b44516"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v3/code/src/repair_report.py",
+      "bytes": 5734,
+      "sha256": "959e310f259f2f970d574a11357693a8c85a8639b179f043b78ab92379f7d362"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v3/code/src/report.py",
+      "bytes": 10044,
+      "sha256": "1cadc7572b80528903387f6de6a63d0a133b1e9c76a97d0edc367eaf3224344d"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v3/code/src/retrieval_jobs.py",
+      "bytes": 3195,
+      "sha256": "d75ce721f085d3df0374142d348c13c924f730b9a9bf1ca221e11733d41951a7"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v3/code/src/selection.py",
+      "bytes": 4167,
+      "sha256": "3336ceae4cdc56c09039a9533176d957f500eb3531311c1200d3f284c5a3cb9e"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v3/code/src/smoke.py",
+      "bytes": 981,
+      "sha256": "7648d17d81ce58f19479014531a09dd6b5c8a0449fad4972b4427cdc8314ce4a"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v3/code/src/statistics.py",
+      "bytes": 2479,
+      "sha256": "1b79c8dd786ea527c5ab46c2a0a18f15df2730a230fa499e4055533f3e1c499d"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v3/code/src/structural_reranker.py",
+      "bytes": 4138,
+      "sha256": "eb96257473e0dadf85ac843a08b9e69d3a2e2ce7363b625778683038296df3d0"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v3/code/src/util.py",
+      "bytes": 4813,
+      "sha256": "67f4fda757a61b607c60adda2bd494acfa0efab356c325c685da849bb1f89668"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v3/code/src/verbalizer.py",
+      "bytes": 4877,
+      "sha256": "106d2d56c4f71ad975f4d1b927a78cec8e8608f319ded05ec7e0a785c10d66c8"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v3/code/tests/test_repair.py",
+      "bytes": 4700,
+      "sha256": "e8e0eea7fe326eed3cebbe99bffc3e7539e10643eddc682ddf575f85e79902ac"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v3/code/tests/test_route_a.py",
+      "bytes": 4286,
+      "sha256": "d92670cf423265744e0bba9d85f4e742076e8138a3551fd2cf00c85471600369"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v3/training/common.py",
+      "bytes": 5284,
+      "sha256": "0add63b0b1ae0421902e1af7a152c66b395e5867632b8c2a506514e2e989abed"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v3/training/cosine.py",
+      "bytes": 2284,
+      "sha256": "7a20b64433505cb9bbad841039b21c121656c1cdeb17b0dacece64ac8ec5ea84"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v3/training/evaluate.py",
+      "bytes": 2333,
+      "sha256": "96c69ff5054fc9c0766791a3dfb62cda160212bbf05812bc2ae4a2aacfb621b5"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v3/training/gated_model.py",
+      "bytes": 2859,
+      "sha256": "97b6c4c0498c51746bdfa9227a635aab1cde3474ab2ec0efd70ab92e6318c049"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v3/training/incident_api.py",
+      "bytes": 4334,
+      "sha256": "543a8332547533d276712d63ab9967c6fdb0e6ffcc28c587fa14802ae1116692"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v3/training/mixed.py",
+      "bytes": 1535,
+      "sha256": "8f97331b8e2262f6765bc5462581f160834783ce431113a5e985fda10039d122"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v3/training/model.py",
+      "bytes": 2635,
+      "sha256": "dbb44ed1366b90564054489c61eba037ade268327e64b0075c3c893e524f21ca"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v3/training/plans.py",
+      "bytes": 2286,
+      "sha256": "59055f4aa12e2ad55b990214700fe80771194fb5573915b0575ae647d476b91f"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v3/training/protocol.json",
+      "bytes": 3327,
+      "sha256": "a5dc2ce613b39f79b434f95d0f47596fe1b5c04ce3f87956eb8da3e1574008db"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v3/training/run_repair.py",
+      "bytes": 1149,
+      "sha256": "faa448bd88c8f98676d35aa82353b0199a3ffd5b5ba18ae38f0e8fbe062a1431"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v3/training/strict_data.py",
+      "bytes": 3530,
+      "sha256": "681d42d7c39edbdf31cf7b95a04a09030e0b1c9cce30f3b63f53ebb31c974494"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v3/training/train.py",
+      "bytes": 6159,
+      "sha256": "2335482da4b091e5e449bd76061ce2b5fbe7794dd4fd0cbe4b3ef461ac9d8c55"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/rerank_v3/training/weighted.py",
+      "bytes": 9453,
+      "sha256": "42e1884e46091eae00095b325b0f4d659d0d5ac858ae48e23a610f93a1a5761d"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/scripts/freeze.py",
+      "bytes": 4280,
+      "sha256": "c9217b92d951cac9acd366ae5ca38895475ae20321f63aaf021ef3bd5a4c26c8"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/scripts/launch_background.sh",
+      "bytes": 536,
+      "sha256": "0c09c03b8f8b17ee632a4ab41b9f67f57d41044badb7ddd7d619931fe94395d8"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/scripts/run_community_experiments.py",
+      "bytes": 12938,
+      "sha256": "536452bb352655c7576aa78b333255b42d29ec147bdeea6d4511e3d9fc8d2634"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/scripts/status.py",
+      "bytes": 199,
+      "sha256": "453438c8616dfb1ad23b72328612ec5d3d862ae8325fb3198d8352754f4d0f8e"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/scripts/verify_isolation.py",
+      "bytes": 1213,
+      "sha256": "0c33c27523e6ad82a3e02b824dadf40afbd9092669e5531b5e6a04df1a3d8a27"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/scripts/archive/archive_data.py",
+      "bytes": 10014,
+      "sha256": "15ac46fca8e2e0b9cb7c92b949178961b714f222740ec308e48bc0f0163128df"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/scripts/archive/requirements.txt",
+      "bytes": 18,
+      "sha256": "0deb411316da0130aa01af82fd4cf277c138a932343f2c21303fda9901d08457"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/scripts/archive/restore_data.py",
+      "bytes": 3661,
+      "sha256": "8ed8dd210630e9a278f2e09f4948754010a0317d3c737e5d498c2883018cfd61"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/scripts/archive/snapshot_inputs.py",
+      "bytes": 3892,
+      "sha256": "bdda2e7aa794b118d893848a2c0bbbb07c3706c74ebf5c933e0420f12bc4d91f"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/scripts/archive/test_archive.py",
+      "bytes": 2016,
+      "sha256": "d3e05f6749b64796af5c8d630001ee771153c08c1c70cb58aa0a8fa614275611"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/scripts/monitor/launch_watch.sh",
+      "bytes": 474,
+      "sha256": "0db8be89bfab5e810673dae9eb9819a482711d32f66a2e364f4462f29b04a178"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/scripts/monitor/test_watch_experiment.py",
+      "bytes": 2035,
+      "sha256": "7c734434491cd237ea5c76f7d0a4927bdbffef449a079fd3df9555f49a5c6060"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/scripts/monitor/watch_experiment.py",
+      "bytes": 10078,
+      "sha256": "b55859b62629c082520180010ef9a7b7955e1fa7d9ed4016239e543f81860bdb"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/src/__init__.py",
+      "bytes": 79,
+      "sha256": "31fb8358edfbb40a43d77dd9eeea19b21dec909a8131694e43329e6a585cb20e"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/src/community_detection.py",
+      "bytes": 1760,
+      "sha256": "1d8477ef5352a1aa53ef24c0d27428556aed76a7ef8ef809498e85646b0552b8"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/src/diagnostics.py",
+      "bytes": 5303,
+      "sha256": "697c8e3d49461cbcb751a5c4bf1ccd1192f9892cfaa2a914a8807365facd93a7"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/src/edge_weighter.py",
+      "bytes": 3846,
+      "sha256": "0110ca96a69ab61de7d71b9afa553a8b3d556d4f182f0f009534cadb5ae92ba8"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/src/evidence_exporter.py",
+      "bytes": 1502,
+      "sha256": "9b1ae9c3683169fb0a09310331906b95ff1fc361a897c81b186a843f351a61b7"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/src/graph_adapter.py",
+      "bytes": 10959,
+      "sha256": "9e1e830086e2137e8cabf0355e6b41294f7ed782de8a765e7b301bb82f08f566"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/src/local_ppr.py",
+      "bytes": 2200,
+      "sha256": "4068ed530a544adcccd5230460e8a6b1d167dc1cc281c387a8220cea00bf295d"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/src/path_extractor.py",
+      "bytes": 8437,
+      "sha256": "e82a12aa931814ec1707cfab2bcee366e115494dcd9c15862e867dafbf90ba6d"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/src/report_writer.py",
+      "bytes": 23675,
+      "sha256": "0bdc320e10b0959e402acab21f84365356ce21bdccc985ec97c3f82d9e16ed5f"
+    },
+    {
+      "path": "code/motif_research/experiments/query_community_v1/tests/test_correctness.py",
+      "bytes": 9566,
+      "sha256": "7aa8de229270cba5781a1a5508a6e06632ecfb11145a7fb9fae78520007d1ce5"
+    },
+    {
+      "path": "code/motif_research/runtime/motif/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "code/motif_research/runtime/motif/base_nbfnet.py",
+      "bytes": 14818,
+      "sha256": "a54f9d20a8808775a7fe1f5d403940b3489afb0718c82e25e6d6ecde5b37be99"
+    },
+    {
+      "path": "code/motif_research/runtime/motif/datasets.py",
+      "bytes": 50129,
+      "sha256": "1ea59cac4c52928e9129231fc8a6249a1c7ed917bd8d78d470fe0c21e1626864"
+    },
+    {
+      "path": "code/motif_research/runtime/motif/layers.py",
+      "bytes": 20450,
+      "sha256": "30416664b6ccb34e64cce59eb194d048ad9ac7b8c24ddf3924bc3483ca02e6d5"
+    },
+    {
+      "path": "code/motif_research/runtime/motif/models.py",
+      "bytes": 14656,
+      "sha256": "40b7b2ce3d31de5977adf14e8a5f28ec5bec799d4163a04f4ea4ba11de836dbc"
+    },
+    {
+      "path": "code/motif_research/runtime/motif/tasks.py",
+      "bytes": 19165,
+      "sha256": "0114cd28fa3708b48b83cde47018a8198d910c7c2b4799964e340856274901be"
+    },
+    {
+      "path": "code/motif_research/runtime/motif/util.py",
+      "bytes": 9433,
+      "sha256": "6405ef0f5c54b7b09bb82638d3443a5e3d26af2da8348a1c6909300da61c41f1"
+    },
+    {
+      "path": "code/motif_research/runtime/motif/rspmm/__init__.py",
+      "bytes": 142,
+      "sha256": "a481f25fce7f46b5d0e947defcb85651866cc506ff8d0ac2a454e548123c33e8"
+    },
+    {
+      "path": "code/motif_research/runtime/motif/rspmm/rspmm.py",
+      "bytes": 9482,
+      "sha256": "4ad004e7ea6edc5de87a5fdbd02663e2a71db8bd1ef969b846612369ea067668"
+    },
+    {
+      "path": "code/motif_research/runtime/motif/rspmm/triton_hyper_segment.py",
+      "bytes": 12645,
+      "sha256": "361f7c12485ec8bda63aedd9cc3559bc248c8cb73306e7d5f108595f08b3ac2a"
+    },
+    {
+      "path": "code/motif_research/runtime/motif/rspmm/triton_rspmm.py",
+      "bytes": 83651,
+      "sha256": "9662c66626a6428920623af5fec951bb1440a935b2bb698785eea266dbf16c1e"
+    },
+    {
+      "path": "code/motif_research/runtime/motif/rspmm/source/operator.cuh",
+      "bytes": 1841,
+      "sha256": "5a4255123a2c9fd62f18e8663eb531bdada06cd98b11e553a52cb7d052e3f118"
+    },
+    {
+      "path": "code/motif_research/runtime/motif/rspmm/source/rspmm.cpp",
+      "bytes": 14098,
+      "sha256": "992a4bfbc95f689e4148fa3f276fe092981e31ca9822966627f0d892cda4cbde"
+    },
+    {
+      "path": "code/motif_research/runtime/motif/rspmm/source/rspmm.cu",
+      "bytes": 17752,
+      "sha256": "ce8e612631299794e3bece7994c980a3d27bc20dda04fdc05c7c92bd92f8b998"
+    },
+    {
+      "path": "code/motif_research/runtime/motif/rspmm/source/rspmm.h",
+      "bytes": 6156,
+      "sha256": "1fa726c7db45655d09f2bd2e67907a7bb298d847533fb93afb92e809beb08a92"
+    },
+    {
+      "path": "code/motif_research/runtime/motif/rspmm/source/util.cuh",
+      "bytes": 623,
+      "sha256": "eb6f48c7f40955a608d461c9bfb2cc9362a830cae5162fc1c360235eed963a98"
+    },
+    {
+      "path": "code/motif_research/upstream/MOTIF_README.md",
+      "bytes": 9801,
+      "sha256": "61872862c6e160d9c822262930778f34f4bde70262c033954c4dce00a905fba4"
+    },
+    {
+      "path": "code/motif_upstream/config/inductive/MOTIF_inference.yaml",
+      "bytes": 864,
+      "sha256": "0eaae874aa9686242633c1fa7a1aed03eb99d70b25aec6d48af3fa2236c2b3f4"
+    },
+    {
+      "path": "code/motif_upstream/config/inductive/ULTRA_inference.yaml",
+      "bytes": 855,
+      "sha256": "878a6279b30615b5eeb114342ef447a0362cf71e2cb1125fd27e2dae675ceeec"
+    },
+    {
+      "path": "code/motif_upstream/config/transductive/MOTIF_inference.yaml",
+      "bytes": 786,
+      "sha256": "7661ba196b3276cff837a46e0f174d0ed123d0cf8e00f1e23de26ea5a1808bd6"
+    },
+    {
+      "path": "code/motif_upstream/config/transductive/MOTIF_pretrain_3g.yaml",
+      "bytes": 833,
+      "sha256": "1321f8e89e527bf27d2e5815fd723a8475970d2d738a83f209eb1f4f4bad1883"
+    },
+    {
+      "path": "code/motif_upstream/config/transductive/ULTRA_inference.yaml",
+      "bytes": 820,
+      "sha256": "cdbd021850c23be1adfe1561dbd0849f41f384f017767569457c34171a93aa3e"
+    },
+    {
+      "path": "code/motif_upstream/config/transductive/ULTRA_pretrain_3g.yaml",
+      "bytes": 881,
+      "sha256": "fee4a0407fe06157274db525f88f7f7630fa441484f6aa8f7e275c9102b08f34"
+    },
+    {
+      "path": "code/motif_upstream/motif/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "code/motif_upstream/motif/base_nbfnet.py",
+      "bytes": 14818,
+      "sha256": "a54f9d20a8808775a7fe1f5d403940b3489afb0718c82e25e6d6ecde5b37be99"
+    },
+    {
+      "path": "code/motif_upstream/motif/datasets.py",
+      "bytes": 50129,
+      "sha256": "1ea59cac4c52928e9129231fc8a6249a1c7ed917bd8d78d470fe0c21e1626864"
+    },
+    {
+      "path": "code/motif_upstream/motif/layers.py",
+      "bytes": 21020,
+      "sha256": "bb9a4bd73a5ea02b480e3d04c19a5ae2fc4f44c7537f11ca30d3a4bb5320f42b"
+    },
+    {
+      "path": "code/motif_upstream/motif/models.py",
+      "bytes": 14902,
+      "sha256": "f91f65893e59b83bb2e9ac5265a793828d30a80237ed7e64af9168c4d42476fc"
+    },
+    {
+      "path": "code/motif_upstream/motif/tasks.py",
+      "bytes": 19165,
+      "sha256": "0114cd28fa3708b48b83cde47018a8198d910c7c2b4799964e340856274901be"
+    },
+    {
+      "path": "code/motif_upstream/motif/util.py",
+      "bytes": 9433,
+      "sha256": "6405ef0f5c54b7b09bb82638d3443a5e3d26af2da8348a1c6909300da61c41f1"
+    },
+    {
+      "path": "code/motif_upstream/motif/rspmm/__init__.py",
+      "bytes": 37,
+      "sha256": "bfc17ff9a568eaa11f62ae31d4bf6d1ecda7f119ed9b7300316a85f05f420498"
+    },
+    {
+      "path": "code/motif_upstream/motif/rspmm/rspmm.py",
+      "bytes": 9482,
+      "sha256": "4ad004e7ea6edc5de87a5fdbd02663e2a71db8bd1ef969b846612369ea067668"
+    },
+    {
+      "path": "code/motif_upstream/motif/rspmm/triton_hyper_segment.py",
+      "bytes": 12645,
+      "sha256": "361f7c12485ec8bda63aedd9cc3559bc248c8cb73306e7d5f108595f08b3ac2a"
+    },
+    {
+      "path": "code/motif_upstream/motif/rspmm/triton_rspmm.py",
+      "bytes": 83651,
+      "sha256": "9662c66626a6428920623af5fec951bb1440a935b2bb698785eea266dbf16c1e"
+    },
+    {
+      "path": "code/motif_upstream/motif/rspmm/source/operator.cuh",
+      "bytes": 1841,
+      "sha256": "5a4255123a2c9fd62f18e8663eb531bdada06cd98b11e553a52cb7d052e3f118"
+    },
+    {
+      "path": "code/motif_upstream/motif/rspmm/source/rspmm.cpp",
+      "bytes": 14098,
+      "sha256": "992a4bfbc95f689e4148fa3f276fe092981e31ca9822966627f0d892cda4cbde"
+    },
+    {
+      "path": "code/motif_upstream/motif/rspmm/source/rspmm.cu",
+      "bytes": 17752,
+      "sha256": "ce8e612631299794e3bece7994c980a3d27bc20dda04fdc05c7c92bd92f8b998"
+    },
+    {
+      "path": "code/motif_upstream/motif/rspmm/source/rspmm.h",
+      "bytes": 6156,
+      "sha256": "1fa726c7db45655d09f2bd2e67907a7bb298d847533fb93afb92e809beb08a92"
+    },
+    {
+      "path": "code/motif_upstream/motif/rspmm/source/util.cuh",
+      "bytes": 623,
+      "sha256": "eb6f48c7f40955a608d461c9bfb2cc9362a830cae5162fc1c360235eed963a98"
+    },
+    {
+      "path": "code/stage7_runtime/README.md",
+      "bytes": 1894,
+      "sha256": "59a2bbd3935c4af9152c08f309ddfca0300f1f2d4a31e98db7b60b632affd496"
+    },
+    {
+      "path": "code/stage7_runtime/analyze.py",
+      "bytes": 26554,
+      "sha256": "48aeffee3f8e6c107385383e87927f1ceeebe443be5806a8927405451dc3be8e"
+    },
+    {
+      "path": "code/stage7_runtime/calibration.py",
+      "bytes": 3744,
+      "sha256": "b315af8bc17807548a00c1429d06caf0b51768cdba16666051d236a9d73e272f"
+    },
+    {
+      "path": "code/stage7_runtime/common.py",
+      "bytes": 4974,
+      "sha256": "6657272c730e8eb83f8fc04b64b9d8e2a6843a2bc7d9238172c559473cf09eed"
+    },
+    {
+      "path": "code/stage7_runtime/engine.py",
+      "bytes": 5696,
+      "sha256": "a2e420aa5aaf8bbd02125025b39351eb96836ef695627eda813bc4e74c14d966"
+    },
+    {
+      "path": "code/stage7_runtime/entity_normalization.py",
+      "bytes": 4974,
+      "sha256": "c40b3516771b1df7d7811c256d14fd38b7433b2d54e66c6322b0fbcf0182d734"
+    },
+    {
+      "path": "code/stage7_runtime/experiment.py",
+      "bytes": 12960,
+      "sha256": "69d07799df610c6b2b9d8e2b1b7e7cdf1f8ef5075bed2d31434988760157633d"
+    },
+    {
+      "path": "code/stage7_runtime/fusion.py",
+      "bytes": 3301,
+      "sha256": "b087871f790672cc611331baa0bf85f8952e42ef40451453842e4d0c64121185"
+    },
+    {
+      "path": "code/stage7_runtime/gated_model.py",
+      "bytes": 2859,
+      "sha256": "97b6c4c0498c51746bdfa9227a635aab1cde3474ab2ec0efd70ab92e6318c049"
+    },
+    {
+      "path": "code/stage7_runtime/package_results.py",
+      "bytes": 1681,
+      "sha256": "e1ecadf0528e6f4cc2b0c0ff11ba1f1f4bb5379683a725db6727887a09c174bc"
+    },
+    {
+      "path": "code/stage7_runtime/plans.py",
+      "bytes": 2286,
+      "sha256": "59055f4aa12e2ad55b990214700fe80771194fb5573915b0575ae647d476b91f"
+    },
+    {
+      "path": "code/stage7_runtime/plot_results.py",
+      "bytes": 2811,
+      "sha256": "459f3b9a223980c78ce003ff6752759209c8e2328b019e991fe0ae967d6e70ea"
+    },
+    {
+      "path": "code/stage7_runtime/protocol.json",
+      "bytes": 18699,
+      "sha256": "5bc53b360c7a07b8c8acde13c4f0fbdaf0bcbafe0c7172c5ca66d6b889f1790f"
+    },
+    {
+      "path": "code/stage7_runtime/report.md",
+      "bytes": 24437,
+      "sha256": "5887ed086c0f8a45b3e2e5307ac70012a983ddbc68886d5ef183b3db11ef5ff1"
+    },
+    {
+      "path": "code/stage7_runtime/run.sh",
+      "bytes": 670,
+      "sha256": "2a46e1ff58a9d57a16d7f3bcc05e549883c6b4281f6976bbb8ac425f2bc184f2"
+    },
+    {
+      "path": "code/stage7_runtime/run_identity.json",
+      "bytes": 2733,
+      "sha256": "7f54ec22fd1bff4c057a7900523bfbaf479d09a9df6ab54393086c961a405e42"
+    },
+    {
+      "path": "code/stage7_runtime/s7util.py",
+      "bytes": 2333,
+      "sha256": "50f62345c8c78f55414855f830ebca5738082cc9f4c62525576cc9410e3df1f5"
+    },
+    {
+      "path": "code/stage7_runtime/status.json",
+      "bytes": 102,
+      "sha256": "57e6675dc5f93ca3a392d4a9ee25f0279abd321a976d5c1c6eef9eda078ad823"
+    },
+    {
+      "path": "code/stage7_runtime/test_operator.py",
+      "bytes": 4060,
+      "sha256": "8a6dd7103e0df9b693afb783eb295b4353c01540a3e81d5cfd9a3ffd13045990"
+    },
+    {
+      "path": "code/stage7_runtime/topology.py",
+      "bytes": 7535,
+      "sha256": "5a16b7cacfc45a53f7e9e071876ddc49a17e19acd787cae43732ae149bd24add"
+    },
+    {
+      "path": "code/stage7_runtime/watch_status.py",
+      "bytes": 574,
+      "sha256": "c4c0a659b8dbdd6e433450508fb648f8278d316e14990a06e644a11ac6ede893"
+    },
+    {
+      "path": "code/stage7_runtime/weighted.py",
+      "bytes": 9453,
+      "sha256": "42e1884e46091eae00095b325b0f4d659d0d5ac858ae48e23a610f93a1a5761d"
+    },
+    {
+      "path": "code/stage7_runtime/workflow.sh",
+      "bytes": 687,
+      "sha256": "27493b56565e43d7cde2f2fd4049ee663688429397952e81f3f5c1b5d47bb546"
+    },
+    {
+      "path": "code/stage7_runtime/runtime/motif/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "code/stage7_runtime/runtime/motif/base_nbfnet.py",
+      "bytes": 14818,
+      "sha256": "a54f9d20a8808775a7fe1f5d403940b3489afb0718c82e25e6d6ecde5b37be99"
+    },
+    {
+      "path": "code/stage7_runtime/runtime/motif/datasets.py",
+      "bytes": 50129,
+      "sha256": "1ea59cac4c52928e9129231fc8a6249a1c7ed917bd8d78d470fe0c21e1626864"
+    },
+    {
+      "path": "code/stage7_runtime/runtime/motif/layers.py",
+      "bytes": 20450,
+      "sha256": "30416664b6ccb34e64cce59eb194d048ad9ac7b8c24ddf3924bc3483ca02e6d5"
+    },
+    {
+      "path": "code/stage7_runtime/runtime/motif/models.py",
+      "bytes": 14656,
+      "sha256": "40b7b2ce3d31de5977adf14e8a5f28ec5bec799d4163a04f4ea4ba11de836dbc"
+    },
+    {
+      "path": "code/stage7_runtime/runtime/motif/tasks.py",
+      "bytes": 19165,
+      "sha256": "0114cd28fa3708b48b83cde47018a8198d910c7c2b4799964e340856274901be"
+    },
+    {
+      "path": "code/stage7_runtime/runtime/motif/util.py",
+      "bytes": 9433,
+      "sha256": "6405ef0f5c54b7b09bb82638d3443a5e3d26af2da8348a1c6909300da61c41f1"
+    },
+    {
+      "path": "code/stage7_runtime/runtime/motif/rspmm/__init__.py",
+      "bytes": 142,
+      "sha256": "a481f25fce7f46b5d0e947defcb85651866cc506ff8d0ac2a454e548123c33e8"
+    },
+    {
+      "path": "code/stage7_runtime/runtime/motif/rspmm/rspmm.py",
+      "bytes": 9482,
+      "sha256": "4ad004e7ea6edc5de87a5fdbd02663e2a71db8bd1ef969b846612369ea067668"
+    },
+    {
+      "path": "code/stage7_runtime/runtime/motif/rspmm/triton_hyper_segment.py",
+      "bytes": 12645,
+      "sha256": "361f7c12485ec8bda63aedd9cc3559bc248c8cb73306e7d5f108595f08b3ac2a"
+    },
+    {
+      "path": "code/stage7_runtime/runtime/motif/rspmm/triton_rspmm.py",
+      "bytes": 83651,
+      "sha256": "9662c66626a6428920623af5fec951bb1440a935b2bb698785eea266dbf16c1e"
+    },
+    {
+      "path": "code/stage7_runtime/runtime/motif/rspmm/source/operator.cuh",
+      "bytes": 1841,
+      "sha256": "5a4255123a2c9fd62f18e8663eb531bdada06cd98b11e553a52cb7d052e3f118"
+    },
+    {
+      "path": "code/stage7_runtime/runtime/motif/rspmm/source/rspmm.cpp",
+      "bytes": 14098,
+      "sha256": "992a4bfbc95f689e4148fa3f276fe092981e31ca9822966627f0d892cda4cbde"
+    },
+    {
+      "path": "code/stage7_runtime/runtime/motif/rspmm/source/rspmm.cu",
+      "bytes": 17752,
+      "sha256": "ce8e612631299794e3bece7994c980a3d27bc20dda04fdc05c7c92bd92f8b998"
+    },
+    {
+      "path": "code/stage7_runtime/runtime/motif/rspmm/source/rspmm.h",
+      "bytes": 6156,
+      "sha256": "1fa726c7db45655d09f2bd2e67907a7bb298d847533fb93afb92e809beb08a92"
+    },
+    {
+      "path": "code/stage7_runtime/runtime/motif/rspmm/source/util.cuh",
+      "bytes": 623,
+      "sha256": "eb6f48c7f40955a608d461c9bfb2cc9362a830cae5162fc1c360235eed963a98"
+    },
+    {
+      "path": "code/third_party_KRLM/README.md",
+      "bytes": 3944,
+      "sha256": "081451ecd56b0b51824abb12b507edce090279a6c12b130c8d3e828993c89f98"
+    },
+    {
+      "path": "code/third_party_KRLM/configs.py",
+      "bytes": 3161,
+      "sha256": "8a6c18b9788b24ceb841b8d2b7587306e7f2a0a89fabd04a113b784a69e7633c"
+    },
+    {
+      "path": "code/third_party_KRLM/environment.yml",
+      "bytes": 8100,
+      "sha256": "acf62af20faecf98689c85294434978029abf671ab3c3fba20e1bb65dc744e8e"
+    },
+    {
+      "path": "code/third_party_KRLM/llama3_model.py",
+      "bytes": 25105,
+      "sha256": "052421c6a6d37506bf03eff35d823c5e8cff745b239d3ddc6799e9297dfa95a2"
+    },
+    {
+      "path": "code/third_party_KRLM/llama_model.py",
+      "bytes": 34877,
+      "sha256": "80c24b9d9978986b798a7edc9a4bb698ea7cbdac2ae8cd8ecdb1ccd2e849a545"
+    },
+    {
+      "path": "code/third_party_KRLM/loader.py",
+      "bytes": 38764,
+      "sha256": "d3fed8760158617c2a95cd242f1a6dcb40465559dad1b1973f021f3ede9f3ee2"
+    },
+    {
+      "path": "code/third_party_KRLM/main.py",
+      "bytes": 12549,
+      "sha256": "45f83e17ded5851cf961f8467fbb00679f4dc25f431211dc4f8a33f8e10cc9c9"
+    },
+    {
+      "path": "code/third_party_KRLM/mistral_model.py",
+      "bytes": 24776,
+      "sha256": "3458ecf35128f0e27495443283d161cb5240daba7cfa42d2ef4bd987e473da6d"
+    },
+    {
+      "path": "code/third_party_KRLM/model_v2.py",
+      "bytes": 24766,
+      "sha256": "8d12a158b60d4ad0d84cf0c4644198111fdd73921b8e03463c6e03b9c8a4afbf"
+    },
+    {
+      "path": "code/third_party_KRLM/preprocess_v2.py",
+      "bytes": 19836,
+      "sha256": "2f7e8176d13690e706b1d975776c1e54c013bac850650569612932bb4447153a"
+    },
+    {
+      "path": "code/third_party_KRLM/pretrain.py",
+      "bytes": 15797,
+      "sha256": "8f2153d1acf1448feab0341d31e5e7728347f567f2f0379a0cba11bda9863aba"
+    },
+    {
+      "path": "code/third_party_KRLM/tasks.py",
+      "bytes": 20694,
+      "sha256": "86342ea4bc110a7b105777c9b358a82b3f23e17dd1a7d63bb0111097860cfd23"
+    },
+    {
+      "path": "code/third_party_KRLM/KGFM/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "code/third_party_KRLM/KGFM/base_nbfnet.py",
+      "bytes": 14818,
+      "sha256": "a54f9d20a8808775a7fe1f5d403940b3489afb0718c82e25e6d6ecde5b37be99"
+    },
+    {
+      "path": "code/third_party_KRLM/KGFM/datasets.py",
+      "bytes": 50129,
+      "sha256": "1ea59cac4c52928e9129231fc8a6249a1c7ed917bd8d78d470fe0c21e1626864"
+    },
+    {
+      "path": "code/third_party_KRLM/KGFM/layers.py",
+      "bytes": 19669,
+      "sha256": "9b0b27a488e33d503805e80cb2c3e63207dca94ffe5d9242e2a1434314f3be89"
+    },
+    {
+      "path": "code/third_party_KRLM/KGFM/models.py",
+      "bytes": 12632,
+      "sha256": "0528aa26e425bb8817185f981cf5c74d66ad0e976901a2b12e98878c91899aa4"
+    },
+    {
+      "path": "code/third_party_KRLM/KGFM/tasks.py",
+      "bytes": 19170,
+      "sha256": "1919b073e1d401ad71f698dde2aff12dff53fee061f64e64d468255f914b3a1d"
+    },
+    {
+      "path": "code/third_party_KRLM/KGFM/util.py",
+      "bytes": 8650,
+      "sha256": "9333dbb9b2680133158becd576091f74eefa89ef69e338cce3d187fa81dce025"
+    },
+    {
+      "path": "code/third_party_KRLM/KGFM/rspmm/__init__.py",
+      "bytes": 37,
+      "sha256": "bfc17ff9a568eaa11f62ae31d4bf6d1ecda7f119ed9b7300316a85f05f420498"
+    },
+    {
+      "path": "code/third_party_KRLM/KGFM/rspmm/rspmm.py",
+      "bytes": 9482,
+      "sha256": "4ad004e7ea6edc5de87a5fdbd02663e2a71db8bd1ef969b846612369ea067668"
+    },
+    {
+      "path": "code/third_party_KRLM/KGFM/rspmm/triton_rspmm.py",
+      "bytes": 83651,
+      "sha256": "9662c66626a6428920623af5fec951bb1440a935b2bb698785eea266dbf16c1e"
+    },
+    {
+      "path": "code/third_party_KRLM/KGFM/rspmm/source/operator.cuh",
+      "bytes": 1841,
+      "sha256": "5a4255123a2c9fd62f18e8663eb531bdada06cd98b11e553a52cb7d052e3f118"
+    },
+    {
+      "path": "code/third_party_KRLM/KGFM/rspmm/source/rspmm.cpp",
+      "bytes": 14098,
+      "sha256": "992a4bfbc95f689e4148fa3f276fe092981e31ca9822966627f0d892cda4cbde"
+    },
+    {
+      "path": "code/third_party_KRLM/KGFM/rspmm/source/rspmm.cu",
+      "bytes": 17752,
+      "sha256": "ce8e612631299794e3bece7994c980a3d27bc20dda04fdc05c7c92bd92f8b998"
+    },
+    {
+      "path": "code/third_party_KRLM/KGFM/rspmm/source/rspmm.h",
+      "bytes": 6156,
+      "sha256": "22274c60635f81d8ec1271ab6b358b305095f5c334bf7188fdb63f9daf1c309d"
+    },
+    {
+      "path": "code/third_party_KRLM/KGFM/rspmm/source/util.cuh",
+      "bytes": 623,
+      "sha256": "eb6f48c7f40955a608d461c9bfb2cc9362a830cae5162fc1c360235eed963a98"
+    },
+    {
+      "path": "code/third_party_KRLM/KGFM_config/config.yaml",
+      "bytes": 804,
+      "sha256": "636ab4b7d04171e8938d2399f73585fa7dfba1fbb836be252a2f8e5310e5e501"
+    },
+    {
+      "path": "meta/activate_4090.sh",
+      "bytes": 1222,
+      "sha256": "a517281ce7a8253bcb9f85ce6e05970423ca28b7926475f230a557e936dd3ae9"
+    },
+    {
+      "path": "meta/check_local_imports.py",
+      "bytes": 770,
+      "sha256": "59be13549db93d86e9fab67c556e85c2ac7e12a5bfdc128cc37fe34739b6bbf1"
+    },
+    {
+      "path": "meta/inspect_official_pt.py",
+      "bytes": 1023,
+      "sha256": "d1e7051223a30aa234368beb489e4c52c320ad2feca11f22802c86618b3d3f0f"
+    },
+    {
+      "path": "meta/requirements_4090_linux.txt",
+      "bytes": 967,
+      "sha256": "c90525c367a543d5c51cf2db1b351483fb233726fbb07ddaf5e22b3c4b763d2f"
+    },
+    {
+      "path": "meta/verify_bundle.py",
+      "bytes": 1370,
+      "sha256": "0a60cf1cc93294bc165962ba5abcbb8669078309c6ba807a1de436479fa5ff08"
+    },
+    {
+      "path": "meta/verify_dev_200.py",
+      "bytes": 1723,
+      "sha256": "de46817b4c2519619812d30df7c5adee8a04dd8cf8d4e671a1cdf0025decfa99"
+    }
+  ],
+  "source_file_count": 407,
+  "source_bytes": 3136620,
+  "omitted": "Model checkpoints, PT/LLM weights, datasets, semantic text payloads, caches, results, training logs, compiled binaries, archives, secrets and handoff state.",
+  "source_bytes_preserved": true
+}

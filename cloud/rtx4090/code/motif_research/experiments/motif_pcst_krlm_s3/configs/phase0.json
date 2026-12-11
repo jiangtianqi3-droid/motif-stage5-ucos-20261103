@@ -1,0 +1,21 @@
+{
+  "phase": 0,
+  "seed": 7241,
+  "candidate_k": 50,
+  "embedding_dim": "from_verified_manifest",
+  "path_hidden_dim": 32,
+  "path_max_hops": 3,
+  "evidence_budget": 32,
+  "use_tree_gnn": true,
+  "mode_a_ratios": [[50, 0], [45, 5], [40, 10], [35, 15], [30, 20]],
+  "mode_b_alpha_initialization": "exact_zero",
+  "fusion": {"gamma_max": 0.5, "margin_scale": 1.0, "evidence_scale": 32.0, "fit_parameters": false},
+  "sample_queries_per_graph": 4,
+  "train_backbone": false,
+  "llm_api_requests": 0,
+  "download_large_llm_weights": false,
+  "run_25_graph_model_evaluation": false,
+  "mock_device": "cpu",
+  "real_export_runtime": "/mnt/d/ultra-phase1-env/env/bin/python",
+  "official_krlm_commit": "984f7f5e890271a949c8f7b1105ea653f29eb765"
+}
